@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca de Ramais Internos</title>
+    <!-- Favicon (ícone na aba do navegador) -->
+    <link rel="icon" type="image/png" href="/logo.png">
+    <!-- Alternativa para .ico -->
+    <!-- <link rel="icon" type="image/x-icon" href="/favicon.ico"> -->
+    <link rel="stylesheet" href="style.css">
+ </head>
+<body>
+    <div class="container">
+        <div class="imagem">
+        <img src="/fundo.png" alt="Logo" class="logo-fixo" width="600" height="200">
+        </div>
+        <div class="header">
+            <h1>🔍 Busca de Ramais Internos</h1>
+            <p>Localize facilmente ramais, setores e gerentes</p>
+        </div>
+
+        <div class="nav-bar">
+            <a href="#" onclick="irParaAdministracao(event)" class="link">⚙️ Administração</a>
+        </div>
+
+        <div id="alertContainer"></div>
+
+        <div class="search-section">
+            <div class="search-container">
+                <div class="search-field">
+                    <label for="searchNome">Nome</label>
+                    <input type="text" id="searchNome" placeholder="Ex: Harry...">
+                </div>
+                <div class="search-field">
+                    <label for="searchRamal">Ramal</label>
+                    <input type="text" id="searchRamal" placeholder="Ex: 3674, 3664...">
+                </div>
+                <div class="search-field">
+                    <label for="searchSetor">Setor</label>
+                    <input type="text" id="searchSetor" placeholder="Ex: Administrativo...">
+                </div>
+                <div class="search-field">
+                    <label for="searchGerente">Gerente</label>
+                    <input type="text" id="searchGerente" placeholder="Ex: Marina...">
+                </div>
+                <div class="search-field">
+                    <label for="searchTelefone">Telefone</label>
+                    <input type="text" id="searchTelefone" placeholder="Ex: (47) 12345-6789">
+                </div>
+                <div class="search-field">
+                    <label for="searchFilial">Filial</label>
+                    <input type="text" id="searchFilial" placeholder="Ex: SEDE">
+                </div>
+            </div>
+            <div class="button-group">
+                <button class="btn btn-search" onclick="buscar()">Buscar</button>
+                <button class="btn btn-clear" onclick="limpar()">Limpar</button>
+            </div>
+        </div>
+
+        <div class="results-section">
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Carregando dados...</p>
+            </div>
+
+            <div id="statsContainer" class="stats"></div>
+
+            <div id="resultsInfo" class="results-info"></div>
+
+            <div class="table-responsive">
+                <table id="resultsTable">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Ramal</th>
+                            <th>Setor</th>
+                            <th>Filial</th>
+                            <th>Gerente</th>
+                            <th>Telefone</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsBody">
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="noResults" class="no-results" style="display: none;">
+                <p>📭 Nenhum resultado encontrado</p>
+                <p style="font-size: 12px;">Tente ajustar seus critérios de busca</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Ramais Internos | Última atualização: <span id="updateDate"></span></p>
+        </div>
+    </div>
+
+    <script>
+        let dadosOriginais = [];
+
+        // Inicializar ao carregar a página
+        document.addEventListener('DOMContentLoaded', function() {
+            carregarDados();
+            document.getElementById('updateDate').textContent = new Date().toLocaleDateString('pt-BR');
+            
+            // Permitir busca ao pressionar Enter
+            document.querySelectorAll('.search-field input').forEach(input => {
+                input.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        buscar();
+                    }
+                });
+            });
+        });
+
+        function carregarDados() {
+            document.getElementById('loading').style.display = 'block';
+
+            // Fazer requisição GET ao servidor para obter os dados (rota pública)
+            fetch('/api/ramais-publico')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Erro ao carregar dados do servidor');
+                    }
+                    return response.json();
+                })
+                .then(dados => {
+                    dadosOriginais = dados;
+                    exibirResultados(dadosOriginais);
+                    document.getElementById('loading').style.display = 'none';
+                })
+                .catch(erro => {
+                    console.error('Erro:', erro);
+                    mostrarAlerta('Erro ao carregar dados: ' + erro.message, 'error');
+                    document.getElementById('loading').style.display = 'none';
+                });
+        }
+
+        function buscar() {
+            const nome = document.getElementById('searchNome').value.toLowerCase();
+            const ramal = document.getElementById('searchRamal').value.toLowerCase();
+            const setor = document.getElementById('searchSetor').value.toLowerCase();
+            const filial = document.getElementById('searchFilial').value.toLowerCase();
+            const gerente = document.getElementById('searchGerente').value.toLowerCase();
+            const telefone = document.getElementById('searchTelefone').value.toLowerCase();
+
+            document.getElementById('loading').style.display = 'block';
+
+            // Simular processamento
+            setTimeout(() => {
+                const resultados = dadosOriginais.filter(item => {
+                    return (nome === '' || (item.nome || '').toLowerCase().includes(nome)) &&
+                           (ramal === '' || (item.ramal || '').toLowerCase().includes(ramal)) &&
+                           (setor === '' || (item.setor || '').toLowerCase().includes(setor)) &&
+                           (filial === '' || (item.filial || '').toLowerCase().includes(filial)) &&
+                           (gerente === '' || (item.gerente || '').toLowerCase().includes(gerente)) &&
+                           (telefone === '' || (item.telefone || '').toLowerCase().includes(telefone));
+                });
+
+                document.getElementById('loading').style.display = 'none';
+                exibirResultados(resultados);
+            }, 300);
+        }
+
+        function exibirResultados(resultados) {
+            const tbody = document.getElementById('resultsBody');
+            const noResults = document.getElementById('noResults');
+            const resultsInfo = document.getElementById('resultsInfo');
+            const statsContainer = document.getElementById('statsContainer');
+            const resultsTable = document.getElementById('resultsTable');
+
+            tbody.innerHTML = '';
+
+            if (resultados.length === 0) {
+                noResults.style.display = 'block';
+                resultsTable.style.display = 'none';
+                resultsInfo.innerHTML = '';
+                statsContainer.innerHTML = '';
+                return;
+            }
+
+            noResults.style.display = 'none';
+            resultsTable.style.display = 'table';
+
+            // Exibir informações dos resultados
+            resultsInfo.innerHTML = `<strong>${resultados.length}</strong> resultado(s) encontrado(s)`;
+
+            // Calcular estatísticas
+            const setores = new Set(resultados.map(r => r.setor).filter(s => s !== ''));
+            const gerentes = new Set(resultados.map(r => r.gerente).filter(g => g !== ''));
+
+            statsContainer.innerHTML = `
+                <div class="stat-card">
+                    <div class="number">${resultados.length}</div>
+                    <div class="label">Total de Registros</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">${setores.size}</div>
+                    <div class="label">Setores</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">${gerentes.size}</div>
+                    <div class="label">Gerentes</div>
+                </div>
+            `;
+
+            // Preencher tabela
+            resultados.forEach(item => {
+                const row = document.createElement('tr');
+
+                // Limpa o telefone removendo tudo que não é número
+                const numeroLimpo = item.telefone ? item.telefone.replace(/\D/g, '') : '';
+                        
+                row.innerHTML = `
+                    <td>${item.nome || '-'}</td>
+                    <td><strong>${item.ramal || '-'}</strong></td>
+                    <td  style="text-align: center">${item.setor || '-'}</td>
+                    <td>${item.filial || '-'}</td>
+                    <td>${item.gerente || '-'}</td>
+                    <td>
+                        ${
+                            numeroLimpo
+                                ? `<a href="https://wa.me/55${numeroLimpo}" target="_blank" class="whats-link">
+                                    <img src="img/whats.png" alt="WhatsApp" style="width:20px; vertical-align:middle; margin-right:5px;">
+                                     ${item.telefone}
+                                   </a>`
+                                : '-'
+                        }
+                    </td>
+                `;
+                
+                tbody.appendChild(row);
+            });
+            /*
+            resultados.forEach(item => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${item.nome || '-'}</td>
+                    <td><strong>${item.ramal || '-'}</strong></td>
+                    <td>${item.setor || '-'}</td>
+                    <td>${item.gerente || '-'}</td>
+                    <td>${item.telefone || '-'}</td>
+                `;
+                tbody.appendChild(row);
+            });*/
+
+        }
+
+        function limpar() {
+            document.getElementById('searchNome').value = '';
+            document.getElementById('searchRamal').value = '';
+            document.getElementById('searchSetor').value = '';
+            document.getElementById('searchFilial').value = '';
+            document.getElementById('searchGerente').value = '';
+            document.getElementById('searchTelefone').value = '';
+            
+            exibirResultados(dadosOriginais);
+            document.getElementById('searchNome').focus();
+        }
+
+         function mostrarAlerta(mensagem, tipo) {
+            const alertContainer = document.getElementById('alertContainer');
+            const alertDiv = document.createElement('div');
+            alertDiv.className = `alert alert-${tipo}`;
+            alertDiv.textContent = mensagem;
+            alertContainer.innerHTML = '';
+            alertContainer.appendChild(alertDiv);
+            setTimeout(() => {
+                alertDiv.remove();
+            }, 5000);
+        }
+
+        function irParaAdministracao(event) {
+            event.preventDefault();
+            fetch('/api/verificar-autenticacao')
+                .then(response => {
+                    if (response.ok) {
+                        window.location.href = '/admin_ramais.html';
+                    } else {
+                        window.location.href = '/login';
+                    }
+                })
+                .catch(erro => {
+                    console.error('Erro ao verificar autenticacao:', erro);
+                    window.location.href = '/login';
+                });
+        }
+    </script>
+</body>
+</html>

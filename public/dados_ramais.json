@@ -1,0 +1,2174 @@
+[
+  {
+    "nome": "MARINA",
+    "ramal": "3674",
+    "setor": "ADMINISTRATIVO",
+    "filial": "ADMINISTRATIVO",
+    "gerente": "N/A",
+    "telefone": "47992193565"
+  },
+  {
+    "nome": "ALMIR",
+    "ramal": "3664",
+    "setor": "ALMOXARIFADO",
+    "filial": "SEDE",
+    "gerente": "N/A",
+    "telefone": "99249-3608"
+  },
+  {
+    "nome": "DEIVID",
+    "ramal": "3683",
+    "setor": "ALMOXARIFADO",
+    "gerente": "N/A",
+    "telefone": "99132-6791"
+  },
+  {
+    "nome": "ESTELA BRUDER",
+    "ramal": "3032",
+    "setor": "ALMOXARIFADO",
+    "gerente": "N/A",
+    "telefone": "99219-5793"
+  },
+  {
+    "nome": "NICOLAS",
+    "ramal": "3046",
+    "setor": "AMBIENTAL",
+    "gerente": "N/A",
+    "telefone": "99113-9242"
+  },
+  {
+    "nome": "DORIANE",
+    "ramal": "3036",
+    "setor": "AREA SOCIAL",
+    "gerente": "N/A",
+    "telefone": "99252-8706"
+  },
+  {
+    "nome": "NAIR",
+    "ramal": "3666",
+    "setor": "AREA SOCIAL",
+    "gerente": "N/A",
+    "telefone": "99221-5564"
+  },
+  {
+    "nome": "GENTIL",
+    "ramal": "3047",
+    "setor": "AREA TECNICA",
+    "gerente": "N/A",
+    "telefone": "99219-3314"
+  },
+  {
+    "nome": "IRAN",
+    "ramal": "3047",
+    "setor": "AREA TECNICA",
+    "gerente": "N/A",
+    "telefone": "99190-8778"
+  },
+  {
+    "nome": "RAUL MARCOLA",
+    "ramal": "3651",
+    "setor": "AREA TECNICA",
+    "gerente": "N/A",
+    "telefone": "99249-3613"
+  },
+  {
+    "nome": "LAYON",
+    "ramal": "3027",
+    "setor": "BALANCA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "VANDERLEI",
+    "ramal": "3025",
+    "setor": "BALANCA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ANDERSON",
+    "ramal": "3694",
+    "setor": "CD LOGISTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ANDRESSA",
+    "ramal": "3653",
+    "setor": "CD LOGISTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "CRISTIANO",
+    "ramal": "3038",
+    "setor": "CD LOGISTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "EDINA PCE",
+    "ramal": "3021",
+    "setor": "CD LOGISTICA",
+    "gerente": "N/A",
+    "telefone": "99237-1736"
+  },
+  {
+    "nome": "FERNANDO DIECKMANN",
+    "ramal": "3045",
+    "setor": "CD LOGISTICA",
+    "gerente": "N/A",
+    "telefone": "99136-4028"
+  },
+  {
+    "nome": "ISRAEL",
+    "ramal": "3694",
+    "setor": "CD LOGISTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "KARIN",
+    "ramal": "3671",
+    "setor": "CD LOGISTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LUCAS RECEBIMENTO",
+    "ramal": "3038",
+    "setor": "CD LOGISTICA",
+    "gerente": "N/A",
+    "telefone": "99262-3006"
+  },
+  {
+    "nome": "ALIPIO",
+    "ramal": "3016",
+    "setor": "COMERCIAL / VENDAS",
+    "gerente": "N/A",
+    "telefone": "99157-1677"
+  },
+  {
+    "nome": "FERNANDO",
+    "ramal": "3001",
+    "setor": "COMERCIAL / VENDAS",
+    "gerente": "N/A",
+    "telefone": "99219-3458"
+  },
+  {
+    "nome": "RANIERI",
+    "ramal": "3682",
+    "setor": "COMERCIAL / VENDAS",
+    "gerente": "N/A",
+    "telefone": "99284-6195"
+  },
+  {
+    "nome": "RENATA",
+    "ramal": "3037",
+    "setor": "COMERCIAL / VENDAS",
+    "gerente": "N/A",
+    "telefone": "99250-1693"
+  },
+  {
+    "nome": "ALINE",
+    "ramal": "3665",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "99261-4252"
+  },
+  {
+    "nome": "DJON",
+    "ramal": "3685",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "99219-3416"
+  },
+  {
+    "nome": "COORDENADOR BEBIDAS",
+    "ramal": "3009",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "KARINE",
+    "ramal": "3030",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "99239-3284"
+  },
+  {
+    "nome": "MARYELEN",
+    "ramal": "3012",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "RITA",
+    "ramal": "3018",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "99163-2744"
+  },
+  {
+    "nome": "RITA",
+    "ramal": "3018",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "99163-2744"
+  },
+  {
+    "nome": "RICHARD",
+    "ramal": "3028",
+    "setor": "COMPRAS AGRICOLA",
+    "gerente": "N/A",
+    "telefone": "99162-1737"
+  },
+  {
+    "nome": "GILSON",
+    "ramal": "3033",
+    "setor": "COMPRAS AGRICOLA",
+    "gerente": "N/A",
+    "telefone": "99157-1644"
+  },
+  {
+    "nome": "HENRIQUE",
+    "ramal": "3023",
+    "setor": "COMPRAS AGRICOLA",
+    "gerente": "N/A",
+    "telefone": "99249-3595"
+  },
+  {
+    "nome": "JOAO",
+    "ramal": "3679",
+    "setor": "COMPRAS AGRICOLA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "NEIMAR",
+    "ramal": "3679",
+    "setor": "COMPRAS AGRICOLA",
+    "gerente": "N/A",
+    "telefone": "99219-3414"
+  },
+  {
+    "nome": "ADAMI",
+    "ramal": "3015",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "99159-0994"
+  },
+  {
+    "nome": "ALEX",
+    "ramal": "3049",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "99285-0032"
+  },
+  {
+    "nome": "ANA PAULA",
+    "ramal": "3049",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "BEATRIZ PEREIRA MARTINS",
+    "ramal": "3049",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "BRENDA MARIA",
+    "ramal": "3655",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "DAIANE",
+    "ramal": "3008",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "FRANCIELE",
+    "ramal": "3677",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "GABRIELE",
+    "ramal": "3008",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ISIS",
+    "ramal": "3008",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JACIANE",
+    "ramal": "3017",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "KARINA",
+    "ramal": "3017",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LEONARDO",
+    "ramal": "3678",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LUANA",
+    "ramal": "3017",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LUCI CLEIA",
+    "ramal": "3049",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "NICOLAS",
+    "ramal": "3017",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ROSANA",
+    "ramal": "3008",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "CENTRAL DE NOTAS",
+    "ramal": "3678",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JAMES",
+    "ramal": "3005",
+    "setor": "CONTROLADORIA",
+    "gerente": "N/A",
+    "telefone": "99219-3561"
+  },
+  {
+    "nome": "JOSIANE",
+    "ramal": "3005",
+    "setor": "CONTROLADORIA",
+    "gerente": "N/A",
+    "telefone": "99261-4075"
+  },
+  {
+    "nome": "LUIS FERNANDO PORTO",
+    "ramal": "3005",
+    "setor": "CONTROLADORIA",
+    "gerente": "N/A",
+    "telefone": "99254-5453"
+  },
+  {
+    "nome": "ADOLAR",
+    "ramal": "3035",
+    "setor": "FABRICA DE RACOES",
+    "gerente": "N/A",
+    "telefone": "99254-4142"
+  },
+  {
+    "nome": "JANAINA GARCIA",
+    "ramal": "3048",
+    "setor": "FABRICA DE RACOES",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "MAICON",
+    "ramal": "3048",
+    "setor": "FABRICA DE RACOES",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ADRIANA",
+    "ramal": "3042",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ALEXANDRO",
+    "ramal": "3010",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99252-9580"
+  },
+  {
+    "nome": "CARLOS A. BACHMANN",
+    "ramal": "3042",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "CAROLINE T. SEIBT",
+    "ramal": "3040",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "CLEITON",
+    "ramal": "3014",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ESTELA",
+    "ramal": "3041",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99167-6708"
+  },
+  {
+    "nome": "ELISANGELA",
+    "ramal": "3020",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99261-3853"
+  },
+  {
+    "nome": "GABRIEL DUTRA RIBEIRO",
+    "ramal": "3014",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "GABRIEL LUIZ FARIAS",
+    "ramal": "3020",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "MARLON",
+    "ramal": "3013",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99219-3584"
+  },
+  {
+    "nome": "RUAN (OFFICE BOY)",
+    "ramal": "3042",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99228-0798"
+  },
+  {
+    "nome": "ADRIANO IMPRENSA",
+    "ramal": "3652",
+    "setor": "IMPRENSA",
+    "gerente": "N/A",
+    "telefone": "99159-2959"
+  },
+  {
+    "nome": "LEONARDA IMPRENSA",
+    "ramal": "3652",
+    "setor": "IMPRENSA",
+    "gerente": "N/A",
+    "telefone": "99167-4773"
+  },
+  {
+    "nome": "RAFAEL IMPRENSA",
+    "ramal": "3652",
+    "setor": "IMPRENSA",
+    "gerente": "N/A",
+    "telefone": "99284-5128"
+  },
+  {
+    "nome": "OFICINA MANUTENCAO",
+    "ramal": "3660",
+    "setor": "MANUTENCAO",
+    "gerente": "N/A",
+    "telefone": "99103-4867"
+  },
+  {
+    "nome": "LOJAO BR",
+    "ramal": "3693",
+    "setor": "MERCADO BR",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "MERCADO BR",
+    "ramal": "3044",
+    "setor": "MERCADO BR",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JOSY FERNANDA PORTARIA 2 (NOTAS)",
+    "ramal": "3662",
+    "setor": "PORTARIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LINDOMAR PORTARIA 2 (NOTAS)",
+    "ramal": "3658",
+    "setor": "PORTARIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "PORTARIA 1",
+    "ramal": "3003",
+    "setor": "PORTARIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "HARRY",
+    "ramal": "3002",
+    "setor": "PRESIDÊNCIA",
+    "gerente": "N/A",
+    "telefone": "99253-5438"
+  },
+  {
+    "nome": "RENATO",
+    "ramal": "3651",
+    "setor": "PRESIDÊNCIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "KAUA",
+    "ramal": "3657",
+    "setor": "PRODUCAO",
+    "gerente": "N/A",
+    "telefone": "99292-2296"
+  },
+  {
+    "nome": "FABIANO",
+    "ramal": "3027",
+    "setor": "PRODUCAO",
+    "gerente": "N/A",
+    "telefone": "99159-1186"
+  },
+  {
+    "nome": "MOACIR WARMLING",
+    "ramal": "3046",
+    "setor": "PRODUCAO",
+    "gerente": "N/A",
+    "telefone": "99219-3478"
+  },
+  {
+    "nome": "JONATAN CESAR",
+    "ramal": "3022",
+    "setor": "PROJETOS",
+    "gerente": "N/A",
+    "telefone": "99161-6867"
+  },
+  {
+    "nome": "ANA CAROLINA",
+    "ramal": "3675",
+    "setor": "RH",
+    "gerente": "JANAINA",
+    "telefone": "99192-3992"
+  },
+  {
+    "nome": "EDINA",
+    "ramal": "3676",
+    "setor": "RH",
+    "gerente": "JANAINA",
+    "telefone": "99232-5838"
+  },
+  {
+    "nome": "JANAINA RH",
+    "ramal": "3019",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "99261-3935"
+  },
+  {
+    "nome": "LISSANDRA",
+    "ramal": "3034",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "99232-5838"
+  },
+  {
+    "nome": "LUCIANA",
+    "ramal": "3672",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "99158-8166"
+  },
+  {
+    "nome": "SIRLENE",
+    "ramal": "3654",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "99230-6669"
+  },
+  {
+    "nome": "SALA DE REUNIOES",
+    "ramal": "3650",
+    "setor": "SALA DE REUNIAO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JONATHAN MOURAO",
+    "ramal": "3681",
+    "setor": "SEG. NO TRABALHO",
+    "gerente": "N/A",
+    "telefone": "99261-4123"
+  },
+  {
+    "nome": "JONATA PORTAL",
+    "ramal": "3663",
+    "setor": "SEG. NO TRABALHO",
+    "gerente": "N/A",
+    "telefone": "99237-6211"
+  },
+  {
+    "nome": "DIEGO BUENO PETRY",
+    "ramal": "3669",
+    "setor": "T.I",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LAURA",
+    "ramal": "3667",
+    "setor": "T.I",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ENDERSON",
+    "ramal": "3669",
+    "setor": "T.I",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "GUSTAVO",
+    "ramal": "3684",
+    "setor": "T.I",
+    "gerente": "N/A",
+    "telefone": "99275-3015"
+  },
+  {
+    "nome": "HERMES",
+    "ramal": "3004",
+    "setor": "T.I",
+    "gerente": "N/A",
+    "telefone": "99261-3868"
+  },
+  {
+    "nome": "MAIKY",
+    "ramal": "3661",
+    "setor": "T.I",
+    "gerente": "N/A",
+    "telefone": "47991606266"
+  },
+  {
+    "nome": "RODRIGO MARCOLA",
+    "ramal": "3006",
+    "setor": "T.I",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ADROALDO",
+    "ramal": "3006",
+    "setor": "T.I",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ANDRIELE",
+    "ramal": "3656",
+    "setor": "TRANSPORTES",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "DJEISON",
+    "ramal": "3656",
+    "setor": "TRANSPORTES",
+    "gerente": "N/A",
+    "telefone": "99284-9606"
+  },
+  {
+    "nome": "LUCAS TRANSPORTE",
+    "ramal": "3656",
+    "setor": "TRANSPORTES",
+    "gerente": "N/A",
+    "telefone": "99202-9260"
+  },
+  {
+    "nome": "LUCAS VETERINARIO",
+    "ramal": "3651",
+    "setor": "VETERINARIO",
+    "gerente": "N/A",
+    "telefone": "99172-0903"
+  },
+  {
+    "nome": "PEDRO VETERINARIO",
+    "ramal": "3651",
+    "setor": "VETERINARIO",
+    "gerente": "N/A",
+    "telefone": "99101-4689"
+  },
+  {
+    "nome": "AGRONOMICA",
+    "ramal": "723",
+    "setor": "AGRONOMICA",
+    "gerente": "ADRIANO",
+    "telefone": "3542-0147"
+  },
+  {
+    "nome": "ALFREDO WAGNER",
+    "ramal": "733",
+    "setor": "ALFREDO WAGNER",
+    "gerente": "RUBIA",
+    "telefone": "(48) 3276-1245"
+  },
+  {
+    "nome": "ASCURRA",
+    "ramal": "726",
+    "setor": "ASCURRA",
+    "gerente": "YURI",
+    "telefone": "(47) 3383-0444"
+  },
+  {
+    "nome": "ATALANTA",
+    "ramal": "797",
+    "setor": "ATALANTA",
+    "gerente": "JAISON",
+    "telefone": "3535-0026"
+  },
+  {
+    "nome": "AURORA",
+    "ramal": "764",
+    "setor": "AURORA",
+    "gerente": "PAULO",
+    "telefone": "3524-0219"
+  },
+  {
+    "nome": "BENEDITO NOVO",
+    "ramal": "742",
+    "setor": "BENEDITO NOVO",
+    "gerente": "VALDIR",
+    "telefone": "(47) 3385-0141 / 3385-1870"
+  },
+  {
+    "nome": "BOM RETIRO",
+    "ramal": "741",
+    "setor": "BOM RETIRO",
+    "gerente": "MARCELO",
+    "telefone": "(49) 3277-0241 / 3277-0054"
+  },
+  {
+    "nome": "BOM RETIRO PRODUCAO",
+    "ramal": "785",
+    "setor": "BOM RETIRO PRODUCAO",
+    "gerente": "LEONARDO",
+    "telefone": "99172-3723"
+  },
+  {
+    "nome": "BRACO DO TROMBUDO",
+    "ramal": "725",
+    "setor": "BRACO DO TROMBUDO",
+    "gerente": "RAUL",
+    "telefone": "3547-0130 / 3547-0231"
+  },
+  {
+    "nome": "DONA EMMA",
+    "ramal": "783",
+    "setor": "DONA EMMA",
+    "gerente": "ADEMIR",
+    "telefone": "3364-0017 / 3364-0118"
+  },
+  {
+    "nome": "GASPAR",
+    "ramal": "772",
+    "setor": "GASPAR",
+    "gerente": "VICTOR",
+    "telefone": "(47) 3332-0616 / 3332-5825"
+  },
+  {
+    "nome": "GUARAMIRIM",
+    "ramal": "777",
+    "setor": "GUARAMIRIM",
+    "gerente": "ROSENILDO",
+    "telefone": "(47) 3373-6871"
+  },
+  {
+    "nome": "ILHOTA",
+    "ramal": "761",
+    "setor": "ILHOTA",
+    "gerente": "ELIAS",
+    "telefone": "99142-5113"
+  },
+  {
+    "nome": "IMBUIA",
+    "ramal": "759",
+    "setor": "IMBUIA",
+    "gerente": "JOAO",
+    "telefone": "3557-1930"
+  },
+  {
+    "nome": "ITAJAI",
+    "ramal": "782",
+    "setor": "ITAJAI",
+    "gerente": "BRYAN",
+    "telefone": "(47) 3248-8000 / 3346-3450"
+  },
+  {
+    "nome": "ITUPORANGA UNID.RECEB.",
+    "ramal": "778",
+    "setor": "ITUPORANGA UNID.RECEB.",
+    "gerente": "RONAN",
+    "telefone": "3533-4168 / 3533-1069"
+  },
+  {
+    "nome": "ITUPORANGA",
+    "ramal": "771",
+    "setor": "ITUPORANGA",
+    "gerente": "AILTON  /  SCHEILA",
+    "telefone": "3533-1491 / 3533-3359  /  3533-1070"
+  },
+  {
+    "nome": "JOSE BOITEUX",
+    "ramal": "786",
+    "setor": "JOSE BOITEUX",
+    "gerente": "PAULO",
+    "telefone": "3352-7057 / 3352-7546"
+  },
+  {
+    "nome": "LONTRAS",
+    "ramal": "789",
+    "setor": "LONTRAS",
+    "gerente": "DAVI",
+    "telefone": "3523-0138 / 3525-5402"
+  },
+  {
+    "nome": "LUIZ ALVES",
+    "ramal": "788",
+    "setor": "LUIZ ALVES",
+    "gerente": "RODRIGO",
+    "telefone": "(47) 3304-0083"
+  },
+  {
+    "nome": "MERCADO BR",
+    "ramal": "3044",
+    "setor": "MERCADO BR",
+    "gerente": "JOSE NILTON",
+    "telefone": "(47) 35250399 / 35214785 / 35252033 / 35253380"
+  },
+  {
+    "nome": "OTACILIO COSTA",
+    "ramal": "755",
+    "setor": "OTACILIO COSTA",
+    "gerente": "DAMIAN",
+    "telefone": "(49) 3275-2457"
+  },
+  {
+    "nome": "PALMEIRA",
+    "ramal": "751",
+    "setor": "PALMEIRA",
+    "gerente": "CRISTIANE",
+    "telefone": "(49) 3240-0883"
+  },
+  {
+    "nome": "PETROLANDIA",
+    "ramal": "791",
+    "setor": "PETROLANDIA",
+    "gerente": "MARCIO",
+    "telefone": "3536-1101 / 3536-1242"
+  },
+  {
+    "nome": "PETROLANDIA SECADOR",
+    "ramal": "750",
+    "setor": "PETROLANDIA SECADOR",
+    "gerente": "RICARDO",
+    "telefone": "3536-1138"
+  },
+  {
+    "nome": "POUSO REDONDO ENGENHO",
+    "ramal": "762",
+    "setor": "POUSO REDONDO ENGENHO",
+    "gerente": "NORBERTO",
+    "telefone": "3545-1137 / 3545-1129"
+  },
+  {
+    "nome": "POUSO REDONDO LOJAO",
+    "ramal": "792",
+    "setor": "POUSO REDONDO LOJAO",
+    "gerente": "ZENILDE",
+    "telefone": "3545-1764"
+  },
+  {
+    "nome": "PRESIDENTE GETULIO",
+    "ramal": "793",
+    "setor": "PRESIDENTE GETULIO",
+    "gerente": "FABIO BUBLITZ",
+    "telefone": "3352-1599 / 3352-1198"
+  },
+  {
+    "nome": "RIO DO CAMPO",
+    "ramal": "721",
+    "setor": "RIO DO CAMPO",
+    "gerente": "NILSON",
+    "telefone": "3564-1152 / 3564-0304"
+  },
+  {
+    "nome": "RIO DO OESTE",
+    "ramal": "795",
+    "setor": "RIO DO OESTE",
+    "gerente": "FABIO ELLER",
+    "telefone": "3543-0145"
+  },
+  {
+    "nome": "RIO DO OESTE ENGENHO",
+    "ramal": "790",
+    "setor": "RIO DO OESTE ENGENHO",
+    "gerente": "FABIO ELLER",
+    "telefone": "3543-0556"
+  },
+  {
+    "nome": "RIO DOS CEDROS",
+    "ramal": "743",
+    "setor": "RIO DOS CEDROS",
+    "gerente": "RICARDO",
+    "telefone": "(47) 3386-1161"
+  },
+  {
+    "nome": "RIO RAFAEL",
+    "ramal": "799",
+    "setor": "RIO RAFAEL",
+    "gerente": "RAISA",
+    "telefone": "99253-9513"
+  },
+  {
+    "nome": "RIO SELIM",
+    "ramal": "787",
+    "setor": "RIO SELIM",
+    "gerente": "RAISA",
+    "telefone": "99219-3384"
+  },
+  {
+    "nome": "SALETE",
+    "ramal": "728",
+    "setor": "SALETE",
+    "gerente": "ARMANDO",
+    "telefone": "3563-0221"
+  },
+  {
+    "nome": "SANTA TEREZINHA",
+    "ramal": "779",
+    "setor": "SANTA TEREZINHA",
+    "gerente": "ANTONIO LAERCIO",
+    "telefone": "3135-0024"
+  },
+  {
+    "nome": "SANTO AMARO DA IMPERATRIZ",
+    "ramal": "760",
+    "setor": "SANTO AMARO DA IMPERATRIZ",
+    "gerente": "ROBSON",
+    "telefone": "(48) 3374-7269"
+  },
+  {
+    "nome": "SAO JOSE DOS PINHAIS",
+    "ramal": "781",
+    "setor": "SAO JOSE DOS PINHAIS",
+    "gerente": "",
+    "telefone": "(41) 3106-0071"
+  },
+  {
+    "nome": "SERRA DOS INDIOS",
+    "ramal": "794",
+    "setor": "SERRA DOS INDIOS",
+    "gerente": "CLAUDIO",
+    "telefone": "3352-6040"
+  },
+  {
+    "nome": "TAIO",
+    "ramal": "773",
+    "setor": "TAIO",
+    "gerente": "CRISTINA  /  DIONEI",
+    "telefone": "3562-1277 / 3562-0363 / 3300-0413 / 3300-0414"
+  },
+  {
+    "nome": "TIJUCAS",
+    "ramal": "714",
+    "setor": "TIJUCAS",
+    "gerente": "ILIANE",
+    "telefone": "(48) 3263-6489"
+  },
+  {
+    "nome": "TIMBO",
+    "ramal": "746",
+    "setor": "TIMBO",
+    "gerente": "ODIRLEI (CHICO)",
+    "telefone": "(47) 3382-0224 / 3382-0089"
+  },
+  {
+    "nome": "TOCA GRANDE",
+    "ramal": "756",
+    "setor": "TOCA GRANDE",
+    "gerente": "FABIO ELLER",
+    "telefone": "99230-1345"
+  },
+  {
+    "nome": "TROMBUDO CENTRAL GRAOS",
+    "ramal": "763",
+    "setor": "TROMBUDO CENTRAL GRAOS",
+    "gerente": "JONATAN",
+    "telefone": "3300-1454 / 3300-1443"
+  },
+  {
+    "nome": "TROMBUDO CENTRAL CD AGRICOLA",
+    "ramal": "711",
+    "setor": "TROMBUDO CENTRAL CD AGRICOLA",
+    "gerente": "CLEBER",
+    "telefone": "3180-0136"
+  },
+  {
+    "nome": "VIDAL RAMOS",
+    "ramal": "727",
+    "setor": "VIDAL RAMOS",
+    "gerente": "JARBAS",
+    "telefone": "3356-1131"
+  },
+  {
+    "nome": "WITMARSUM MERCADO",
+    "ramal": "796",
+    "setor": "WITMARSUM MERCADO",
+    "gerente": "FLAVIA",
+    "telefone": "3358-0131"
+  },
+  {
+    "nome": "WITMARSUM LOJAO",
+    "ramal": "757",
+    "setor": "WITMARSUM LOJAO",
+    "gerente": "FLAVIA",
+    "telefone": "3358-0404"
+  },
+  {
+    "nome": "AGRONOMICA FINANCEIRO",
+    "ramal": "723",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99254-4831"
+  },
+  {
+    "nome": "AGRONOMICA LOJA AGRICOLA",
+    "ramal": "723",
+    "setor": "LOJA AGRICOLA",
+    "gerente": "N/A",
+    "telefone": "99221-8912"
+  },
+  {
+    "nome": "AGRONOMICA ADRIANO GERENTE",
+    "ramal": "723",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99139-1235"
+  },
+  {
+    "nome": "AGRONOMICA LEANDRO",
+    "ramal": "723",
+    "setor": "LEANDRO",
+    "gerente": "N/A",
+    "telefone": "99233-6918"
+  },
+  {
+    "nome": "AGRONOMICA ANA PATRICIA",
+    "ramal": "723",
+    "setor": "SUB GERENTE",
+    "gerente": "N/A",
+    "telefone": "99284-8856"
+  },
+  {
+    "nome": "ALFREDO WAGNER",
+    "ramal": "733",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99157-9864"
+  },
+  {
+    "nome": "ALFREDO WAGNER RUBIA GERENTE",
+    "ramal": "733",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99147-0274"
+  },
+  {
+    "nome": "ALFREDO WAGNER EVANDRO",
+    "ramal": "733",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99190-3954"
+  },
+  {
+    "nome": "ALFREDO WAGNER NATANAEL",
+    "ramal": "733",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99201-9954"
+  },
+  {
+    "nome": "ALFREDO WAGNER FELIPE",
+    "ramal": "733",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99283-2918"
+  },
+  {
+    "nome": "AURORA PAULO",
+    "ramal": "726",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99261-4205"
+  },
+  {
+    "nome": "ASCURRA YURI",
+    "ramal": "726",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99156-9928"
+  },
+  {
+    "nome": "ASCURRA JOAO MARIA",
+    "ramal": "726",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99283-9169"
+  },
+  {
+    "nome": "ATALANTA JAISON GERENTE",
+    "ramal": "797",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99985-0207"
+  },
+  {
+    "nome": "ATALANTA WESLEY TECNICO",
+    "ramal": "797",
+    "setor": "TECNICO",
+    "gerente": "N/A",
+    "telefone": "99673-3576"
+  },
+  {
+    "nome": "ATALANTA CRISTIAN FEUZER- AREA TECNICA",
+    "ramal": "797",
+    "setor": "AREA TECNICA",
+    "gerente": "N/A",
+    "telefone": "99687-0146"
+  },
+  {
+    "nome": "BENEDITO NOVO LOJA",
+    "ramal": "742",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99248-9752"
+  },
+  {
+    "nome": "BENEDITO NOVO GERENTE (VAGNER)",
+    "ramal": "742",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99191-5732"
+  },
+  {
+    "nome": "BENEDITO NOVO CLEITO RESPONSAVEL FABRICA E CD",
+    "ramal": "742",
+    "setor": "RESP. FABRICA",
+    "gerente": "N/A",
+    "telefone": "99284-9945"
+  },
+  {
+    "nome": "BENEDITO NOVO ROSEMERI FINANCEIRO",
+    "ramal": "742",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99285-0866"
+  },
+  {
+    "nome": "BENEDITO NOVO JOSE NALDO",
+    "ramal": "742",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99170-9323"
+  },
+  {
+    "nome": "BENEDITO NOVO ROSEMAR LIDER DE LOJA",
+    "ramal": "742",
+    "setor": "LIDER LOJA",
+    "gerente": "N/A",
+    "telefone": "99205-3126"
+  },
+  {
+    "nome": "BENEDITO NOVO CATIA LIDER DE LOJA",
+    "ramal": "742",
+    "setor": "LIDER LOJA",
+    "gerente": "N/A",
+    "telefone": "99211-7593"
+  },
+  {
+    "nome": "BENEDITO NOVO VAGNER",
+    "ramal": "742",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99283-8352"
+  },
+  {
+    "nome": "BOM RETIRO MARCELO GERENTE",
+    "ramal": "741",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99261-4246"
+  },
+  {
+    "nome": "BOM RETIRO VANESSA TECNICA",
+    "ramal": "742",
+    "setor": "TECNICO",
+    "gerente": "N/A",
+    "telefone": "98401-0132"
+  },
+  {
+    "nome": "BOM RETIRO ROLNEI PRODUCAO",
+    "ramal": "743",
+    "setor": "PRODUCAO",
+    "gerente": "N/A",
+    "telefone": "99172-3723"
+  },
+  {
+    "nome": "BOM RETIRO SIBELI",
+    "ramal": "744",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99284-9558"
+  },
+  {
+    "nome": "BOM RETIRO RODRIGO",
+    "ramal": "745",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99284-3665"
+  },
+  {
+    "nome": "BOM RETIRO SILAS PELOZZATTO",
+    "ramal": "746",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99161-3412"
+  },
+  {
+    "nome": "BRACO DO TROMBUDO RAUL GERENTE",
+    "ramal": "725",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99104-6884"
+  },
+  {
+    "nome": "BRACO DO TROMBUDO LOJA AGRICOLA",
+    "ramal": "726",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99249-3635"
+  },
+  {
+    "nome": "BRACO DO TROMBUDO EDUARDO TECNICO",
+    "ramal": "727",
+    "setor": "TECNICO",
+    "gerente": "N/A",
+    "telefone": "99128-3783"
+  },
+  {
+    "nome": "DONA EMMA ADEMIR GERENTE",
+    "ramal": "783",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99985-0427"
+  },
+  {
+    "nome": "GASPAR LOJA",
+    "ramal": "772",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99254-1799"
+  },
+  {
+    "nome": "GASPAR VICTOR GERENTE",
+    "ramal": "772",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99219-3389"
+  },
+  {
+    "nome": "GASPAR TACIEL",
+    "ramal": "772",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99219-3763"
+  },
+  {
+    "nome": "GASPAR ELIANE",
+    "ramal": "772",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99261-3963"
+  },
+  {
+    "nome": "GASPAR WESLEY",
+    "ramal": "772",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99284-2733"
+  },
+  {
+    "nome": "GUARAMIRIM ANA",
+    "ramal": "777",
+    "setor": "SUB GERENTE",
+    "gerente": "N/A",
+    "telefone": "99177-0887"
+  },
+  {
+    "nome": "GUARAMIRIM ROSENILDO GERENTE",
+    "ramal": "777",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99113-7410"
+  },
+  {
+    "nome": "GUARAMIRIM TIAGO",
+    "ramal": "777",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99219-3496"
+  },
+  {
+    "nome": "GUARAMIRIM GUIDOMAR",
+    "ramal": "777",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99167-6108"
+  },
+  {
+    "nome": "IMBUIA LOJA",
+    "ramal": "759",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99244-2355"
+  },
+  {
+    "nome": "IMBUIA RUBIA EISING SUBGERENTE",
+    "ramal": "759",
+    "setor": "SUB GERENTE",
+    "gerente": "N/A",
+    "telefone": "99985-2245"
+  },
+  {
+    "nome": "IMBUIA JARBAS",
+    "ramal": "759",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99187-9026"
+  },
+  {
+    "nome": "ILHOTA ELIAS",
+    "ramal": "761",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99142-5113"
+  },
+  {
+    "nome": "ITAJAI LOJA",
+    "ramal": "782",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99192-8085"
+  },
+  {
+    "nome": "ITAJAI LUCAS",
+    "ramal": "782",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99219-3468"
+  },
+  {
+    "nome": "ITAJAI  BRYAN GERENTE",
+    "ramal": "782",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99161-3662"
+  },
+  {
+    "nome": "ITUPORANGA MERCADO",
+    "ramal": "771",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99248-8717"
+  },
+  {
+    "nome": "ITUPORANGA MERCADO AILTON GERENTE",
+    "ramal": "771",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99186-9171"
+  },
+  {
+    "nome": "ITUPORANGA LOJAO FINANCEIRO",
+    "ramal": "771",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99261-3949"
+  },
+  {
+    "nome": "ITUPORANGA LOJAO",
+    "ramal": "771",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99156-8809"
+  },
+  {
+    "nome": "ITUPORANGA LOJAO SCHEILA GERENTE",
+    "ramal": "771",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99261-3919"
+  },
+  {
+    "nome": "ITUPORANGA LOJAO ENTREGAS",
+    "ramal": "771",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99261-4196"
+  },
+  {
+    "nome": "ITUPORANGA LOJAO JEAN",
+    "ramal": "771",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99128-0916"
+  },
+  {
+    "nome": "ITUPORANGA LOJAO CLEUVIR",
+    "ramal": "771",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99158-0489"
+  },
+  {
+    "nome": "ITUPORANGA LOJAO",
+    "ramal": "771",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99157-2438"
+  },
+  {
+    "nome": "ITUPORANGA LOJAO JOSUE",
+    "ramal": "771",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99211-4682"
+  },
+  {
+    "nome": "ITUPORANGA LOJAO GUILHERME",
+    "ramal": "771",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99159-4594"
+  },
+  {
+    "nome": "ITUPORANGA UNIDADE RONAN",
+    "ramal": "778",
+    "setor": "REC. UNIDADE",
+    "gerente": "N/A",
+    "telefone": "99147-9193"
+  },
+  {
+    "nome": "JOSE BOITEUX PAULO GERENTE",
+    "ramal": "786",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99985-0946"
+  },
+  {
+    "nome": "LONTRAS LOJA",
+    "ramal": "789",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99248-6017"
+  },
+  {
+    "nome": "LONTRAS DAVI GERENTE",
+    "ramal": "789",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99261-4158"
+  },
+  {
+    "nome": "LONTRAS RODRIGO TECNICO",
+    "ramal": "789",
+    "setor": "TECNICO",
+    "gerente": "N/A",
+    "telefone": "99107-0830"
+  },
+  {
+    "nome": "LONTRAS MARCOS TECNICO",
+    "ramal": "789",
+    "setor": "TECNICO",
+    "gerente": "N/A",
+    "telefone": "99214-3707"
+  },
+  {
+    "nome": "LUIZ ALVES RODRIGO GERENTE",
+    "ramal": "788",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99248-5209"
+  },
+  {
+    "nome": "LUIZ ALVES LEILA",
+    "ramal": "788",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99283-4351"
+  },
+  {
+    "nome": "MERCADO BR RECEPCAO",
+    "ramal": "3044",
+    "setor": "RECEPCAO",
+    "gerente": "N/A",
+    "telefone": "99160-7609"
+  },
+  {
+    "nome": "MERCADO BR VALDENIR",
+    "ramal": "3693",
+    "setor": "SUB GERENTE",
+    "gerente": "N/A",
+    "telefone": "99219-3538"
+  },
+  {
+    "nome": "MERCADO BR WENA",
+    "ramal": "3044",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99207-8997"
+  },
+  {
+    "nome": "MERCADO BR LOJAO",
+    "ramal": "3044",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99151-7930"
+  },
+  {
+    "nome": "MERCADO BR GIOVANA",
+    "ramal": "3044",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99186-1318"
+  },
+  {
+    "nome": "MERCADO BR JOSE NILTON",
+    "ramal": "3044",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99254-0461"
+  },
+  {
+    "nome": "MERCADO BR SUBGERENTE MERCADO",
+    "ramal": "3044",
+    "setor": "SUB GERENTE",
+    "gerente": "N/A",
+    "telefone": "99221-9774"
+  },
+  {
+    "nome": "MERCADO BR VANESA",
+    "ramal": "3044",
+    "setor": "LIDER LOJA",
+    "gerente": "N/A",
+    "telefone": "99265-1983"
+  },
+  {
+    "nome": "MERCADO BR IRAIDES",
+    "ramal": "3044",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99285-5358"
+  },
+  {
+    "nome": "MERCADO BR MARCOS",
+    "ramal": "3044",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99283-7852"
+  },
+  {
+    "nome": "OTACILIO COSTA CAMILA GERENTE",
+    "ramal": "755",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99202-0755"
+  },
+  {
+    "nome": "OTACILIO COSTA",
+    "ramal": "755",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99161-5997"
+  },
+  {
+    "nome": "PALMEIRA VENDAS/BALCAO",
+    "ramal": "751",
+    "setor": "VENDA/BALCAO",
+    "gerente": "N/A",
+    "telefone": "(49)99973-0302"
+  },
+  {
+    "nome": "PALMEIRA CRISTIANE GERENTE",
+    "ramal": "751",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99997-0459"
+  },
+  {
+    "nome": "PALMEIRA DANIEL",
+    "ramal": "751",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99687-0132"
+  },
+  {
+    "nome": "PALMEIRA KIUNES",
+    "ramal": "751",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99190-9451"
+  },
+  {
+    "nome": "PALMEIRA DAILON",
+    "ramal": "751",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99200-6575"
+  },
+  {
+    "nome": "PETROLANDIA LOJA",
+    "ramal": "791",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99147-8634"
+  },
+  {
+    "nome": "PETROLANDIA MARCIO GERENTE",
+    "ramal": "791",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99226-7371"
+  },
+  {
+    "nome": "PETROLANDIA CAROLINE TECNICA",
+    "ramal": "791",
+    "setor": "TECNICO",
+    "gerente": "N/A",
+    "telefone": "99149-5794"
+  },
+  {
+    "nome": "PETROLANDIA UNIDADE RICARDO",
+    "ramal": "750",
+    "setor": "REC. UNIDADE",
+    "gerente": "N/A",
+    "telefone": "99152-1137"
+  },
+  {
+    "nome": "POUSO REDONDO LOJAO",
+    "ramal": "792",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99157-6256"
+  },
+  {
+    "nome": "POUSO REDONDO ZENILDE GERENTE",
+    "ramal": "792",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99232-4270"
+  },
+  {
+    "nome": "POUSO REDONDO ALEXANDRE",
+    "ramal": "792",
+    "setor": "TECNICO",
+    "gerente": "N/A",
+    "telefone": "99209-1063"
+  },
+  {
+    "nome": "POUSO REDONDO ANA PAULA",
+    "ramal": "792",
+    "setor": "TECNICO",
+    "gerente": "N/A",
+    "telefone": "99253-1231"
+  },
+  {
+    "nome": "POUSO REDONDO NORBERTO GERENTE",
+    "ramal": "762",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99101-7625"
+  },
+  {
+    "nome": "POUSO REDONDO MARCIO",
+    "ramal": "762",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99284-8239"
+  },
+  {
+    "nome": "POUSO REDONDO ADOLAR",
+    "ramal": "762",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99214-6142"
+  },
+  {
+    "nome": "PRESIDENTE GETULIO ANDREZA",
+    "ramal": "793",
+    "setor": "SUB GERENTE",
+    "gerente": "N/A",
+    "telefone": "99158-9099"
+  },
+  {
+    "nome": "PRESIDENTE GETULIO FABIO BUBLITZ",
+    "ramal": "793",
+    "setor": "SUB GERENTE",
+    "gerente": "N/A",
+    "telefone": "99169-6495"
+  },
+  {
+    "nome": "PRESIDENTE GETULIO MERCADO",
+    "ramal": "793",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99173-2560"
+  },
+  {
+    "nome": "PRESIDENTE GETULIO LOJA",
+    "ramal": "793",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99249-0937"
+  },
+  {
+    "nome": "RIO DO CAMPO NILSO GERENTE",
+    "ramal": "721",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99778-0235"
+  },
+  {
+    "nome": "RIO DO CAMPO ELTON",
+    "ramal": "721",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99778-0224"
+  },
+  {
+    "nome": "RIO DO OESTE FINANCEIRO",
+    "ramal": "795",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99253-3723"
+  },
+  {
+    "nome": "RIO DO OESTE FABIO GERENTE",
+    "ramal": "795",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99261-4359"
+  },
+  {
+    "nome": "RIO DO OESTE RECEBIMENTO",
+    "ramal": "790",
+    "setor": "REC. UNIDADE",
+    "gerente": "N/A",
+    "telefone": "99179-5258"
+  },
+  {
+    "nome": "RIO DO OESTE LOJAO",
+    "ramal": "795",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99207-0585"
+  },
+  {
+    "nome": "RIO DO OESTE JEFFERSON LIDER DE LOJA",
+    "ramal": "795",
+    "setor": "LIDER LOJA",
+    "gerente": "N/A",
+    "telefone": "98412-7048"
+  },
+  {
+    "nome": "RIO DO OESTE GUSTAVO",
+    "ramal": "795",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99283-9424"
+  },
+  {
+    "nome": "RIO DOS CEDROS",
+    "ramal": "743",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99249-0853"
+  },
+  {
+    "nome": "RIO DOS CEDROS RICARDO GERENTE",
+    "ramal": "743",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99153-3581"
+  },
+  {
+    "nome": "RIO RAFAEL LOJA",
+    "ramal": "799",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99253-9513"
+  },
+  {
+    "nome": "RIO RAFAEL RAISA GERENTE",
+    "ramal": "799",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99158-0845"
+  },
+  {
+    "nome": "RIO SELIM",
+    "ramal": "787",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99219-3384"
+  },
+  {
+    "nome": "SANTA TEREZINHA ANTONIO LAERCIO GERENTE",
+    "ramal": "779",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99985-0482"
+  },
+  {
+    "nome": "SANTA TEREZINHA ROMUALDO",
+    "ramal": "779",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "(49)99802-0186"
+  },
+  {
+    "nome": "SANTA TEREZINHA CLETSON",
+    "ramal": "779",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99284-9301"
+  },
+  {
+    "nome": "SANTO AMARO DA IMPERATRIZ ROBSON GERENTE",
+    "ramal": "760",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99221-1336"
+  },
+  {
+    "nome": "SANTO AMARO DA IMPERATRIZ KAUANA",
+    "ramal": "760",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99219-3382"
+  },
+  {
+    "nome": "SALETE ARMANDO GERENTE",
+    "ramal": "728",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99155-6743"
+  },
+  {
+    "nome": "SERRA DOS INDIOS SILVINO GERENTE",
+    "ramal": "794",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99985-1454"
+  },
+  {
+    "nome": "TAIO MERCADO",
+    "ramal": "773",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99248-2297"
+  },
+  {
+    "nome": "TAIO TIAGO RECEBIMENTO",
+    "ramal": "773",
+    "setor": "REC. UNIDADE",
+    "gerente": "N/A",
+    "telefone": "99117-9016"
+  },
+  {
+    "nome": "TAIO DIONEI GERENTE LOJA AGRICOLA",
+    "ramal": "773",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99226-0157"
+  },
+  {
+    "nome": "TAIO LOJA AGRICOLA",
+    "ramal": "773",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99186-6771"
+  },
+  {
+    "nome": "TAIO CRISTINA GERENTE SUPERMERCADO",
+    "ramal": "773",
+    "setor": "MERCADO",
+    "gerente": "N/A",
+    "telefone": "99242-8938"
+  },
+  {
+    "nome": "TAIO FINANCEIRO",
+    "ramal": "773",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99206-0288"
+  },
+  {
+    "nome": "TAIO LUCAS HESSA",
+    "ramal": "773",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99283-7706"
+  },
+  {
+    "nome": "TAIO LUCAS MATEUS DA SILVA",
+    "ramal": "773",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99283-7831"
+  },
+  {
+    "nome": "TIJUCAS ILIANE GERENTE",
+    "ramal": "714",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99143-4773"
+  },
+  {
+    "nome": "TIJUCAS PEDRO",
+    "ramal": "714",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99249-3598"
+  },
+  {
+    "nome": "TIJUCAS",
+    "ramal": "714",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99284-1597"
+  },
+  {
+    "nome": "TIMBO LOJA",
+    "ramal": "746",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99158-0871"
+  },
+  {
+    "nome": "TIMBO CHICO GERENTE",
+    "ramal": "746",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99174-2602"
+  },
+  {
+    "nome": "TIMBO ERIC TECNICO",
+    "ramal": "746",
+    "setor": "TECNICO",
+    "gerente": "N/A",
+    "telefone": "99131-0471"
+  },
+  {
+    "nome": "TOCA GRANDE LOJA",
+    "ramal": "756",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99230-1345"
+  },
+  {
+    "nome": "TOCA GRANDE FABIO GERENTE",
+    "ramal": "756",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99261-4359"
+  },
+  {
+    "nome": "TOCA GRANDE MAICON SUBGERENTE",
+    "ramal": "756",
+    "setor": "SUB GERENTE",
+    "gerente": "N/A",
+    "telefone": "98412-7263"
+  },
+  {
+    "nome": "TOCA GRANDE LOJA",
+    "ramal": "756",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99926-0185"
+  },
+  {
+    "nome": "TROMBUDO CENTRAL ANILSO",
+    "ramal": "763",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99142-6461"
+  },
+  {
+    "nome": "TROMBUDO CENTRAL JONATAN GERENTE DA UNIDADE",
+    "ramal": "763",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99197-4998"
+  },
+  {
+    "nome": "TROMBUDO CENTRAL MARCIO",
+    "ramal": "763",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99284-7294"
+  },
+  {
+    "nome": "VIDAL RAMOS LOJA",
+    "ramal": "727",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99261-4109"
+  },
+  {
+    "nome": "VIDAL RAMOS JARBAS GERENTE",
+    "ramal": "727",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99795-9570"
+  },
+  {
+    "nome": "VIDAL RAMOS GUSTAVO",
+    "ramal": "727",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99252-7630"
+  },
+  {
+    "nome": "WITMARSUM FLAVIA GERENTE",
+    "ramal": "796",
+    "setor": "GERENTE",
+    "gerente": "N/A",
+    "telefone": "99161-2128"
+  },
+  {
+    "nome": "WITMARSUM GISELE",
+    "ramal": "796",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99985-1003"
+  },
+  {
+    "nome": "WITMARSUM HENRIQUE",
+    "ramal": "796",
+    "setor": "LOJA",
+    "gerente": "N/A",
+    "telefone": "99179-3994"
+  },
+  {
+    "nome": "WITMARSUM DELANDIR TECNICO",
+    "ramal": "757",
+    "setor": "TECNICO",
+    "gerente": "N/A",
+    "telefone": "99208-1432"
+  },
+  {
+    "nome": "WITMARSUM CHARLES SUBGERENTE",
+    "ramal": "757",
+    "setor": "SUB GERENTE",
+    "gerente": "N/A",
+    "telefone": "99284-5385"
+  },
+  {
+    "nome": "ANTONIO ITUPORANGA",
+    "ramal": "778",
+    "setor": "COORD TECNICOS",
+    "gerente": "N/A",
+    "telefone": "99162-2924"
+  },
+  {
+    "nome": "CLAUDIO SCHMITT SERRA DOS INDIOS",
+    "ramal": "794",
+    "setor": "COORD TECNICOS",
+    "gerente": "N/A",
+    "telefone": "99985-0807"
+  },
+  {
+    "nome": "JAISON LUIS DOGNINI GASPAR",
+    "ramal": "772",
+    "setor": "COORD TECNICOS",
+    "gerente": "N/A",
+    "telefone": "99205-3695"
+  },
+  {
+    "nome": "MAYLON ROSA TIMBO",
+    "ramal": "746",
+    "setor": "COORD TECNICOS",
+    "gerente": "N/A",
+    "telefone": "99163-2605"
+  },
+  {
+    "nome": "THIAGO MONTIBELLER VIDAL RAMOS",
+    "ramal": "727",
+    "setor": "COORD TECNICOS",
+    "gerente": "N/A",
+    "telefone": "99778-0249"
+  }
+]

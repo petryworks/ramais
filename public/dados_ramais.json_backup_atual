@@ -1,0 +1,1759 @@
+[
+  {
+    "nome": "MARINA - GERENTE",
+    "ramal": "3674",
+    "setor": "ADMINISTRATIVO",
+    "gerente": "N/A",
+    "telefone": ""
+  },
+  {
+    "nome": "ALMIR - ALMOXARIFADO",
+    "ramal": "3664",
+    "setor": "ALMOXARIFADO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ESTELA BRUDER - COMPRAS",
+    "ramal": "3032",
+    "setor": "ALMOXARIFADO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JULIANA KRAUS - COMPRAS",
+    "ramal": "3683",
+    "setor": "ALMOXARIFADO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "DORIANE",
+    "ramal": "3036",
+    "setor": "AREA SOCIAL",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "NAIR - COOPERJOVEM",
+    "ramal": "3666",
+    "setor": "AREA SOCIAL",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "GENTIL",
+    "ramal": "3047",
+    "setor": "AREA TECNICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "IRAN",
+    "ramal": "3047",
+    "setor": "AREA TECNICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "RAUL MARCOLA",
+    "ramal": "3651",
+    "setor": "AREA TECNICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LAYON",
+    "ramal": "3027",
+    "setor": "BALANÇA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "VANDERLEI",
+    "ramal": "3025",
+    "setor": "BALANA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ANDERSON - CARGAS",
+    "ramal": "3694",
+    "setor": "CD - LOGSTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ANDRESSA - RECEBIMENTO",
+    "ramal": "3653",
+    "setor": "CD - LOGSTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "CRISTIANO - RECEBIMENTO",
+    "ramal": "3038",
+    "setor": "CD - LOGSTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "EDINA - PCE",
+    "ramal": "3021",
+    "setor": "CD - LOGSTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "FERNANDO DIECKMANN",
+    "ramal": "3045",
+    "setor": "CD - LOGSTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ISRAEL - CARGAS",
+    "ramal": "3694",
+    "setor": "CD - LOGSTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "KARIN - GERAO DE PEDIDOS",
+    "ramal": "3671",
+    "setor": "CD - LOGSTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LUCAS - RECEBIMENTO",
+    "ramal": "3038",
+    "setor": "CD - LOGSTICA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ALPIO",
+    "ramal": "3016",
+    "setor": "COMERCIAL/VENDAS",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "FERNANDO - GERENTE",
+    "ramal": "3001",
+    "setor": "COMERCIAL/VENDAS",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "RANIERI - SUBGERENTE",
+    "ramal": "3682",
+    "setor": "COMERCIAL/VENDAS",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "RENATA",
+    "ramal": "3037",
+    "setor": "COMERCIAL/VENDAS",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ALINE - PADARIA / BAZAR",
+    "ramal": "3665",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "DJON - MERCEARIA",
+    "ramal": "3685",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "EVERTON COORDENADOR - BEBIDAS",
+    "ramal": "3009",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "KARINE - HIGIENE/ LIMPEZA",
+    "ramal": "3030",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "MARYELEN - FRIOS / CONGELADOS",
+    "ramal": "3012",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "RITA - GERENTE - HORTIFRUTI",
+    "ramal": "3018",
+    "setor": "COMPRAS MERCADO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "RICHARD",
+    "ramal": "3028",
+    "setor": "COMPRAS AGRCOLA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "GILSON - GERENTE",
+    "ramal": "3033",
+    "setor": "COMPRAS AGRCOLA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "HENRIQUE",
+    "ramal": "3023",
+    "setor": "COMPRAS AGRCOLA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JOO",
+    "ramal": "3679",
+    "setor": "COMPRAS AGRCOLA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "NEIMAR",
+    "ramal": "3679",
+    "setor": "COMPRAS AGRCOLA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ALEX - CUSTOS",
+    "ramal": "3049",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ANA PAULA",
+    "ramal": "3049",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "BEATRIZ PEREIRA MARTINS",
+    "ramal": "3049",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "BRENDA MARIA",
+    "ramal": "3655",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "DAIANE",
+    "ramal": "3008",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "FRANCIELE - CENTRAL DE NOTAS",
+    "ramal": "3677",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "GABRIELE",
+    "ramal": "3008",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ISIS",
+    "ramal": "3008",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JACIANE",
+    "ramal": "3017",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "KARINA",
+    "ramal": "3017",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LEONARDO - CENTRAL DE NOTAS",
+    "ramal": "3678",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LUANA",
+    "ramal": "3017",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LUCI CLEIA",
+    "ramal": "3049",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "NICOLAS",
+    "ramal": "3017",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ROSANA - CADASTRO",
+    "ramal": "3008",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "VALDEAN",
+    "ramal": "3008",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JAMES - GERENTE",
+    "ramal": "3005",
+    "setor": "CONTROLADORIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JOSIANE -AMBIENTAL/SUPERVISO INDUSTRIAL",
+    "ramal": "3005",
+    "setor": "CONTROLADORIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LUIS FERNANDO",
+    "ramal": "3005",
+    "setor": "CONTROLADORIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ADOLAR - GERENTE DE PRODUO",
+    "ramal": "3035",
+    "setor": "FBRICA DE RAES",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JANANA GARCIA",
+    "ramal": "3048",
+    "setor": "FBRICA DE RAES",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "MAICON",
+    "ramal": "3048",
+    "setor": "FABRICA DE RAÇÔES",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ADRIANA - CONTAS A PAGAR",
+    "ramal": "3042",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ALEXANDRO",
+    "ramal": "3010",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "CARLOS A. BACHMANN",
+    "ramal": "3042",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "CAROLINE T. SEIBT",
+    "ramal": "3040",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "CLEITON",
+    "ramal": "3014",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "DENISE - GERENTE",
+    "ramal": "3043",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ESTELA",
+    "ramal": "3041",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ELISANGELA - CONTRATOS/JURDICO",
+    "ramal": "3020",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "GABRIEL DUTRA RIBEIRO",
+    "ramal": "3014",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "GABRIEL LUiZ FARIAS - CONTAS A RECEBER",
+    "ramal": "3020",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "MARLON",
+    "ramal": "3013",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "RUAN - MALOTES",
+    "ramal": "3042",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ADRIANO",
+    "ramal": "3652",
+    "setor": "IMPRENSA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LEONARDA",
+    "ramal": "3652",
+    "setor": "IMPRENSA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "RAFAEL",
+    "ramal": "3652",
+    "setor": "IMPRENSA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "OFICINA",
+    "ramal": "3660",
+    "setor": "MANUTENO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LOJO BR",
+    "ramal": "3693",
+    "setor": "MERCADO BR",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "MERCADO BR",
+    "ramal": "3693",
+    "setor": "MERCADO BR",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "RAFAEL LAURETH - PORTARIA 2 (NOTAS)",
+    "ramal": "3662",
+    "setor": "PORTARIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LINDOMAR - PORTARIA 2 (NOTAS)",
+    "ramal": "3658",
+    "setor": "PORTARIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "PORTARIA 1",
+    "ramal": "3003",
+    "setor": "PORTARIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "HARRY - PRESIDENTE",
+    "ramal": "3002",
+    "setor": "PRECIDNCIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "RENATO - VICE-PRESIDENTE",
+    "ramal": "3651",
+    "setor": "PRECIDNCIA",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "KAUA - SEMENTES",
+    "ramal": "3657",
+    "setor": "PRODUO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "FABIANO - CEREAIS",
+    "ramal": "3027",
+    "setor": "PRODUO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "MOACIR WARMLING - GERENTE PRODUO",
+    "ramal": "3046",
+    "setor": "PRODUO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "PAULO MENDES - GERENTE",
+    "ramal": "3022",
+    "setor": "PROJETOS",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JONATAN CESAR",
+    "ramal": "3007",
+    "setor": "PROJETOS",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ANA CAROLINA",
+    "ramal": "3675",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "EDINA",
+    "ramal": "3676",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JANANA - GERENTE",
+    "ramal": "3019",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LISSANDRA",
+    "ramal": "3034",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LUCIANA - COORDENADORA",
+    "ramal": "3672",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "SIRLENE",
+    "ramal": "3654",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "SALA DE REUNIES",
+    "ramal": "3650",
+    "setor": "SALA DE REUNIO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JONATHAN MOURO",
+    "ramal": "3681",
+    "setor": "SEGURANA DO TRABALHO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "JONATA PORTAL",
+    "ramal": "3663",
+    "setor": "SEGURANA DO TRABALHO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "DIEGO BUENO PETRY",
+    "ramal": "3669",
+    "setor": "TI",
+    "gerente": "N/A",
+    "telefone": "47"
+  },
+  {
+    "nome": "LAURA",
+    "ramal": "3667",
+    "setor": "TI",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ENDERSON",
+    "ramal": "3669",
+    "setor": "TI",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "GUSTAVO",
+    "ramal": "3684",
+    "setor": "TI",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "HERMES - COORDENADOR",
+    "ramal": "3004",
+    "setor": "TI",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "MAIKY",
+    "ramal": "3661",
+    "setor": "TI",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "RODRIGO",
+    "ramal": "3006",
+    "setor": "TI",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ADROALDO-MONITORAMENTO",
+    "ramal": "3006",
+    "setor": "TI",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ANDRIELE",
+    "ramal": "3656",
+    "setor": "TRANPOSTES",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "DJEISON - COORDENADOR",
+    "ramal": "3656",
+    "setor": "TRANPOSTES",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LUCAS",
+    "ramal": "3656",
+    "setor": "TRANPOSTES",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "LUCAS",
+    "ramal": "3651",
+    "setor": "VETERINRIO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "PEDRO",
+    "ramal": "3651",
+    "setor": "VETERINRIO",
+    "gerente": "N/A",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "AGRONOMICA",
+    "ramal": "723",
+    "setor": "FILIAL",
+    "gerente": "ADRIANO",
+    "telefone": "3542-0147"
+  },
+  {
+    "nome": "ALFREDO WAGNER",
+    "ramal": "733",
+    "setor": "FILIAL",
+    "gerente": "RUBIA",
+    "telefone": "(48)3276-1245"
+  },
+  {
+    "nome": "ASCURRA",
+    "ramal": "726",
+    "setor": "FILIAL",
+    "gerente": "YURI",
+    "telefone": "(47)3383-0444"
+  },
+  {
+    "nome": "ATALANTA",
+    "ramal": "797",
+    "setor": "FILIAL",
+    "gerente": "JAISON",
+    "telefone": "3535-0026"
+  },
+  {
+    "nome": "AURORA",
+    "ramal": "764",
+    "setor": "FILIAL",
+    "gerente": "PAULO",
+    "telefone": "3524-0219"
+  },
+  {
+    "nome": "BENEDITO NOVO",
+    "ramal": "742",
+    "setor": "FILIAL",
+    "gerente": "VALDIR",
+    "telefone": "(47)3385-0141/3385-1870"
+  },
+  {
+    "nome": "BOM RETIRO",
+    "ramal": "741",
+    "setor": "FILIAL",
+    "gerente": "MARCELO",
+    "telefone": "(49)3277-0241/3277-0054"
+  },
+  {
+    "nome": "BOM RETIRO PRODUO",
+    "ramal": "785",
+    "setor": "FILIAL",
+    "gerente": "LEONARDO",
+    "telefone": "99172-3723"
+  },
+  {
+    "nome": "BRAÇO DO TROMBUDO",
+    "ramal": "725",
+    "setor": "FILIAL",
+    "gerente": "ALINE",
+    "telefone": "3547-0130/3547-0231"
+  },
+  {
+    "nome": "DONA EMMA",
+    "ramal": "783",
+    "setor": "FILIAL",
+    "gerente": "ROSALI",
+    "telefone": "3364-0017/3364-0118"
+  },
+  {
+    "nome": "GASPAR",
+    "ramal": "772",
+    "setor": "FILIAL",
+    "gerente": "VAGNER",
+    "telefone": "(47)3332-0616/3332-5825"
+  },
+  {
+    "nome": "GUARAMIRIM",
+    "ramal": "777",
+    "setor": "FILIAL",
+    "gerente": "ROSENILDO",
+    "telefone": "(47)3373-6871"
+  },
+  {
+    "nome": "ILHOTA",
+    "ramal": "761",
+    "setor": "FILIAL",
+    "gerente": "ANDRE",
+    "telefone": "99142-5113/99201-9954"
+  },
+  {
+    "nome": "IMBUIA",
+    "ramal": "759",
+    "setor": "FILIAL",
+    "gerente": "FABIO",
+    "telefone": "3557-1930"
+  },
+  {
+    "nome": "ITAJAI",
+    "ramal": "782",
+    "setor": "FILIAL",
+    "gerente": "BRYAN",
+    "telefone": "(47)3248-8000/3346-3450"
+  },
+  {
+    "nome": "ITUPORANGA UNID.RECEB.",
+    "ramal": "778",
+    "setor": "FILIAL",
+    "gerente": "RONAN",
+    "telefone": "3533-4168/3533-1069"
+  },
+  {
+    "nome": "ITUPORANGA",
+    "ramal": "771",
+    "setor": "FILIAL",
+    "gerente": "AILTON",
+    "telefone": "3533-1491/3533-3359 / 3533-1070"
+  },
+  {
+    "nome": "ITUPORANGA",
+    "ramal": "784",
+    "setor": "FILIAL",
+    "gerente": "SCHEILA",
+    "telefone": "3533-1491/3533-3359 / 3533-1070"
+  },
+  {
+    "nome": "JOSE BOITEUX",
+    "ramal": "786",
+    "setor": "FILIAL",
+    "gerente": "PAULO",
+    "telefone": "3352-7057/3352-7546"
+  },
+  {
+    "nome": "LONTRAS",
+    "ramal": "789",
+    "setor": "FILIAL",
+    "gerente": "DAVI",
+    "telefone": "3523-0138/3525-5402"
+  },
+  {
+    "nome": "LUIZ ALVES",
+    "ramal": "788",
+    "setor": "FILIAL",
+    "gerente": "DAIVID",
+    "telefone": "(47)3304-0083"
+  },
+  {
+    "nome": "MERCADO BR",
+    "ramal": "3044",
+    "setor": "FILIAL",
+    "gerente": "JOS NILTON",
+    "telefone": "(47)35250399/35214785/35252033/35253380"
+  },
+  {
+    "nome": "OTACILIO COSTA",
+    "ramal": "755",
+    "setor": "FILIAL",
+    "gerente": "DAMIAN",
+    "telefone": "(49)3275-2457"
+  },
+  {
+    "nome": "PALMEIRA",
+    "ramal": "751",
+    "setor": "FILIAL",
+    "gerente": "ALEX",
+    "telefone": "(49)3240-0883"
+  },
+  {
+    "nome": "PETROLANDIA",
+    "ramal": "791",
+    "setor": "FILIAL",
+    "gerente": "MARCIO",
+    "telefone": "3536-1101/3536-1242"
+  },
+  {
+    "nome": "PETROLANDIA SECADOR",
+    "ramal": "750",
+    "setor": "FILIAL",
+    "gerente": "RICARDO",
+    "telefone": "3536-1138"
+  },
+  {
+    "nome": "POUSO REDONDO ENGENHO",
+    "ramal": "762",
+    "setor": "FILIAL",
+    "gerente": "NORBERTO",
+    "telefone": "3545-1137/3545-1129"
+  },
+  {
+    "nome": "POUSO REDONDO LOJO",
+    "ramal": "792",
+    "setor": "FILIAL",
+    "gerente": "ZENILDE",
+    "telefone": "3545-1764"
+  },
+  {
+    "nome": "PRESIDENTE GETULIO",
+    "ramal": "793",
+    "setor": "FILIAL",
+    "gerente": "FABIO BUBLITZ",
+    "telefone": "3352-1599/3352-1198"
+  },
+  {
+    "nome": "RIO DO CAMPO",
+    "ramal": "721",
+    "setor": "FILIAL",
+    "gerente": "NILSON",
+    "telefone": "3564-1152/3564-0304"
+  },
+  {
+    "nome": "RIO DO OESTE",
+    "ramal": "795",
+    "setor": "FILIAL",
+    "gerente": "FABIO ELLER",
+    "telefone": "3543-0145"
+  },
+  {
+    "nome": "RIO DO OESTE ENGENHO",
+    "ramal": "790",
+    "setor": "FILIAL",
+    "gerente": "FABIO ELLER",
+    "telefone": "3543-0556"
+  },
+  {
+    "nome": "RIO DOS CEDROS",
+    "ramal": "743",
+    "setor": "FILIAL",
+    "gerente": "RICARDO",
+    "telefone": "(47)3386-1161"
+  },
+  {
+    "nome": "RIO RAFAEL",
+    "ramal": "799",
+    "setor": "FILIAL",
+    "gerente": "RAISA",
+    "telefone": "99253-9513"
+  },
+  {
+    "nome": "RIO SELIM",
+    "ramal": "787",
+    "setor": "FILIAL",
+    "gerente": "RAISA",
+    "telefone": "99219-3384"
+  },
+  {
+    "nome": "SALETE",
+    "ramal": "728",
+    "setor": "FILIAL",
+    "gerente": "ARMANDO",
+    "telefone": "3563-0221"
+  },
+  {
+    "nome": "SANTA TEREZINHA",
+    "ramal": "779",
+    "setor": "FILIAL",
+    "gerente": "LAERCIO",
+    "telefone": "3135-0024"
+  },
+  {
+    "nome": "SANTO AMARO DA IMPERATRIZ",
+    "ramal": "760",
+    "setor": "FILIAL",
+    "gerente": "ROBSON",
+    "telefone": "(48)3374-7269"
+  },
+  {
+    "nome": "SÂO JOSÉ DOS PINHAIS",
+    "ramal": "781",
+    "setor": "FILIAL",
+    "gerente": "N/A",
+    "telefone": "(41)3106-0071"
+  },
+  {
+    "nome": "SERRA DOS INDIOS",
+    "ramal": "794",
+    "setor": "FILIAL",
+    "gerente": "SILVINO",
+    "telefone": "3352-6040"
+  },
+  {
+    "nome": "TAIO",
+    "ramal": "773",
+    "setor": "FILIAL",
+    "gerente": "CRISTINA / SILVONEI",
+    "telefone": "3562-1277/3562-0363/3300-0413/3300-0414"
+  },
+  {
+    "nome": "TIJUCAS",
+    "ramal": "714",
+    "setor": "FILIAL",
+    "gerente": "ILIANE",
+    "telefone": "(48)3263-6489"
+  },
+  {
+    "nome": "TIMB",
+    "ramal": "746",
+    "setor": "FILIAL",
+    "gerente": "ODIRLEI (CHICO)",
+    "telefone": "(47)3382-0224/3382-0089"
+  },
+  {
+    "nome": "TOCA GRANDE",
+    "ramal": "756",
+    "setor": "FILIAL",
+    "gerente": "PEDRO",
+    "telefone": "99230-1345"
+  },
+  {
+    "nome": "TROMBUDO CENTRAL",
+    "ramal": "763",
+    "setor": "FILIAL",
+    "gerente": "ANILSO",
+    "telefone": "3300-1454/3300-1443"
+  },
+  {
+    "nome": "VIDAL RAMOS",
+    "ramal": "727",
+    "setor": "FILIAL",
+    "gerente": "JARBAS",
+    "telefone": "3356-1131"
+  },
+  {
+    "nome": "WITMARSUM MERCADO",
+    "ramal": "796",
+    "setor": "FILIAL",
+    "gerente": "FLAVIA",
+    "telefone": "3358-0131"
+  },
+  {
+    "nome": "WITMARSUM LOJO",
+    "ramal": "757",
+    "setor": "FILIAL",
+    "gerente": "FLAVIA",
+    "telefone": "3358-0404"
+  },
+  {
+    "nome": "CD AGRCOLA",
+    "ramal": "711",
+    "setor": "FILIAL",
+    "gerente": "N/A",
+    "telefone": "3521-0144/3521-0256"
+  },
+  {
+    "nome": "diego",
+    "ramal": "3669",
+    "setor": "TI",
+    "gerente": "eu mesmo",
+    "telefone": "N/A"
+  },
+  {
+    "nome": "ACYR",
+    "ramal": "N/A",
+    "setor": "GERENTE ABASTECIMENTO DE LOJAS",
+    "gerente": "N/A",
+    "telefone": "99253-7592"
+  },
+  {
+    "nome": "ADAMI",
+    "ramal": "N/A",
+    "setor": "CONTÁBIL",
+    "gerente": "N/A",
+    "telefone": "99159-0994"
+  },
+  {
+    "nome": "ADOLAR",
+    "ramal": "N/A",
+    "setor": "FÁBRICA DE RAÇÃO",
+    "gerente": "N/A",
+    "telefone": "99254-4142"
+  },
+  {
+    "nome": "ALEX",
+    "ramal": "N/A",
+    "setor": "CUSTOS",
+    "gerente": "N/A",
+    "telefone": "99285-0032"
+  },
+  {
+    "nome": "ALEXANDRO",
+    "ramal": "N/A",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99252-9580"
+  },
+  {
+    "nome": "ALINE",
+    "ramal": "N/A",
+    "setor": "COMPRAS",
+    "gerente": "N/A",
+    "telefone": "99261-4252"
+  },
+  {
+    "nome": "ALMIR",
+    "ramal": "N/A",
+    "setor": "ALMOXARIFADO",
+    "gerente": "N/A",
+    "telefone": "99249-3608"
+  },
+  {
+    "nome": "ALIPIO",
+    "ramal": "N/A",
+    "setor": "COMERCIALIZAÇÃO",
+    "gerente": "N/A",
+    "telefone": "99157-1677"
+  },
+  {
+    "nome": "ANA CAROLINA",
+    "ramal": "N/A",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "99192-3992"
+  },
+  {
+    "nome": "NICOLAS",
+    "ramal": "N/A",
+    "setor": "AMBIENTAL",
+    "gerente": "N/A",
+    "telefone": "99113-9242"
+  },
+  {
+    "nome": "ANDRIELE",
+    "ramal": "N/A",
+    "setor": "TRANSPORTES",
+    "gerente": "N/A",
+    "telefone": "99212-9505"
+  },
+  {
+    "nome": "BALANÇA",
+    "ramal": "N/A",
+    "setor": "N/A",
+    "gerente": "N/A",
+    "telefone": "99250-6581"
+  },
+  {
+    "nome": "CD - AGRÍCOLA TROMBUDO CENTRAL",
+    "ramal": "N/A",
+    "setor": "CD",
+    "gerente": "N/A",
+    "telefone": "99115-8337"
+  },
+  {
+    "nome": "CD - AGRÍCOLA CELIO TROMB. CENTRAL",
+    "ramal": "N/A",
+    "setor": "CD",
+    "gerente": "N/A",
+    "telefone": "99243-7695"
+  },
+  {
+    "nome": "CD - BEATRIZ CÓRDOVA",
+    "ramal": "N/A",
+    "setor": "CD",
+    "gerente": "N/A",
+    "telefone": "99165-3896"
+  },
+  {
+    "nome": "CD - CARLOS",
+    "ramal": "N/A",
+    "setor": "CD",
+    "gerente": "N/A",
+    "telefone": "99142-1795"
+  },
+  {
+    "nome": "CD - CARLOS FELIPE",
+    "ramal": "N/A",
+    "setor": "CAREGAMENTO",
+    "gerente": "N/A",
+    "telefone": "99152-4596"
+  },
+  {
+    "nome": "CD - FERNANDO",
+    "ramal": "N/A",
+    "setor": "CD",
+    "gerente": "N/A",
+    "telefone": "99136-4028"
+  },
+  {
+    "nome": "CD - EDINA",
+    "ramal": "N/A",
+    "setor": "CD",
+    "gerente": "N/A",
+    "telefone": "99237-1736"
+  },
+  {
+    "nome": "CD - JOÃO IRINEU",
+    "ramal": "N/A",
+    "setor": "CD",
+    "gerente": "N/A",
+    "telefone": "99165-8889"
+  },
+  {
+    "nome": "CD - LUCAS",
+    "ramal": "N/A",
+    "setor": "RECEBIMENTO",
+    "gerente": "N/A",
+    "telefone": "99262-3006"
+  },
+  {
+    "nome": "CONTABILIDADE",
+    "ramal": "N/A",
+    "setor": "CONTABILIDADE",
+    "gerente": "N/A",
+    "telefone": "99250-0935"
+  },
+  {
+    "nome": "DEIVID",
+    "ramal": "N/A",
+    "setor": "COMPRAS ALMOXARIFADO",
+    "gerente": "N/A",
+    "telefone": "99132-6791"
+  },
+  {
+    "nome": "DENISE",
+    "ramal": "N/A",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99219-3318"
+  },
+  {
+    "nome": "DJEISON",
+    "ramal": "N/A",
+    "setor": "TRANSPORTES",
+    "gerente": "N/A",
+    "telefone": "99284-9606"
+  },
+  {
+    "nome": "DJON MAICON",
+    "ramal": "N/A",
+    "setor": "COMPRAS",
+    "gerente": "N/A",
+    "telefone": "99219-3416"
+  },
+  {
+    "nome": "DORIANE",
+    "ramal": "N/A",
+    "setor": "AÇÕES SOCIAIS",
+    "gerente": "N/A",
+    "telefone": "99252-8706"
+  },
+  {
+    "nome": "BRENDA",
+    "ramal": "N/A",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "99232-5838"
+  },
+  {
+    "nome": "ELISANGELA",
+    "ramal": "N/A",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99261-3853"
+  },
+  {
+    "nome": "ESTELA",
+    "ramal": "N/A",
+    "setor": "COMPRAS ALMOXARIFADO",
+    "gerente": "N/A",
+    "telefone": "99219-5793"
+  },
+  {
+    "nome": "ESTELA",
+    "ramal": "N/A",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99167-6708"
+  },
+  {
+    "nome": "EVERTON",
+    "ramal": "N/A",
+    "setor": "COMPRAS",
+    "gerente": "N/A",
+    "telefone": "99218-3171"
+  },
+  {
+    "nome": "FABIANO MICHELS",
+    "ramal": "N/A",
+    "setor": "CEREAIS",
+    "gerente": "N/A",
+    "telefone": "99159-1186"
+  },
+  {
+    "nome": "FABIO",
+    "ramal": "N/A",
+    "setor": "MANUTENÇÃO",
+    "gerente": "N/A",
+    "telefone": "99254-3369"
+  },
+  {
+    "nome": "FÁBRICA DE RAÇÃO",
+    "ramal": "N/A",
+    "setor": "FÁBRICA DE RAÇÃO",
+    "gerente": "N/A",
+    "telefone": "99167-4253"
+  },
+  {
+    "nome": "FERNANDO",
+    "ramal": "N/A",
+    "setor": "COMERCIALIZAÇÃO",
+    "gerente": "N/A",
+    "telefone": "99219-3458"
+  },
+  {
+    "nome": "GABRIEL",
+    "ramal": "N/A",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99132-5139"
+  },
+  {
+    "nome": "GENTIL",
+    "ramal": "N/A",
+    "setor": "ÁREA TÉCNICA",
+    "gerente": "N/A",
+    "telefone": "99219-3314"
+  },
+  {
+    "nome": "GILSON",
+    "ramal": "N/A",
+    "setor": "COMPRAS",
+    "gerente": "N/A",
+    "telefone": "99157-1644"
+  },
+  {
+    "nome": "GUILHERME WILLEMANN",
+    "ramal": "N/A",
+    "setor": "GERENTE DE LOJAS",
+    "gerente": "N/A",
+    "telefone": "99103-8011"
+  },
+  {
+    "nome": "GUSTAVO",
+    "ramal": "N/A",
+    "setor": "TI",
+    "gerente": "N/A",
+    "telefone": "99275-3015"
+  },
+  {
+    "nome": "HARRY",
+    "ramal": "N/A",
+    "setor": "PRESIDENTE",
+    "gerente": "N/A",
+    "telefone": "99253-5438"
+  },
+  {
+    "nome": "HENRIQUE",
+    "ramal": "N/A",
+    "setor": "COMPRAS",
+    "gerente": "N/A",
+    "telefone": "99249-3595"
+  },
+  {
+    "nome": "HERMES",
+    "ramal": "N/A",
+    "setor": "COORDENADOR TI",
+    "gerente": "N/A",
+    "telefone": "99261-3868"
+  },
+  {
+    "nome": "IMPRENSA",
+    "ramal": "N/A",
+    "setor": "IMPRENSA",
+    "gerente": "N/A",
+    "telefone": "99159-2959"
+  },
+  {
+    "nome": "CENTRAL",
+    "ramal": "N/A",
+    "setor": "CENTRAL",
+    "gerente": "N/A",
+    "telefone": "99177-1917"
+  },
+  {
+    "nome": "CENTRAL",
+    "ramal": "N/A",
+    "setor": "CENTRAL",
+    "gerente": "N/A",
+    "telefone": "99261-4016"
+  },
+  {
+    "nome": "CENTRAL",
+    "ramal": "N/A",
+    "setor": "CENTRAL",
+    "gerente": "N/A",
+    "telefone": "99261-3992"
+  },
+  {
+    "nome": "CENTRAL",
+    "ramal": "N/A",
+    "setor": "CENTRAL",
+    "gerente": "N/A",
+    "telefone": "99219-3444"
+  },
+  {
+    "nome": "CENTRAL",
+    "ramal": "N/A",
+    "setor": "CENTRAL",
+    "gerente": "N/A",
+    "telefone": "99219-3417"
+  },
+  {
+    "nome": "CENTRAL",
+    "ramal": "N/A",
+    "setor": "CENTRAL",
+    "gerente": "N/A",
+    "telefone": "99177-9497"
+  },
+  {
+    "nome": "IMPRENSA",
+    "ramal": "N/A",
+    "setor": "IMPRENSA",
+    "gerente": "N/A",
+    "telefone": "99167-4773"
+  },
+  {
+    "nome": "IRAN",
+    "ramal": "N/A",
+    "setor": "ÁREA TÉCNICA",
+    "gerente": "N/A",
+    "telefone": "99190-8778"
+  },
+  {
+    "nome": "JAMES",
+    "ramal": "N/A",
+    "setor": "GERENTE DE CONTROLADORIA",
+    "gerente": "N/A",
+    "telefone": "99219-3561"
+  },
+  {
+    "nome": "JANAINA",
+    "ramal": "N/A",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "99261-3935"
+  },
+  {
+    "nome": "JEAN C. WILLEMANN",
+    "ramal": "N/A",
+    "setor": "ÁREA TÉCNICA",
+    "gerente": "N/A",
+    "telefone": "99161-0139"
+  },
+  {
+    "nome": "JONATA PORTAL",
+    "ramal": "N/A",
+    "setor": "TÉCNICO DE SEGURANÇA",
+    "gerente": "N/A",
+    "telefone": "99237-6211"
+  },
+  {
+    "nome": "JONATAN CESAR",
+    "ramal": "N/A",
+    "setor": "PROJETOS",
+    "gerente": "N/A",
+    "telefone": "99161-6867"
+  },
+  {
+    "nome": "JONATHAN MOURÃO",
+    "ramal": "N/A",
+    "setor": "TÉCNICO DE SEGURANÇA",
+    "gerente": "N/A",
+    "telefone": "99261-4123"
+  },
+  {
+    "nome": "JONIVALDO",
+    "ramal": "N/A",
+    "setor": "GERENTE OPERACIONAL DE LOJAS",
+    "gerente": "N/A",
+    "telefone": "99200-7712"
+  },
+  {
+    "nome": "JOSÉ",
+    "ramal": "N/A",
+    "setor": "JARDINEIRO",
+    "gerente": "N/A",
+    "telefone": "99205-9080"
+  },
+  {
+    "nome": "JOSIANE",
+    "ramal": "N/A",
+    "setor": "SUPERVISORA INDUSTRIAL",
+    "gerente": "N/A",
+    "telefone": "99261-4075"
+  },
+  {
+    "nome": "JOSIEL",
+    "ramal": "N/A",
+    "setor": "MANUTENÇÃO",
+    "gerente": "N/A",
+    "telefone": "99200-9148"
+  },
+  {
+    "nome": "KARINE",
+    "ramal": "N/A",
+    "setor": "COMPRAS",
+    "gerente": "N/A",
+    "telefone": "99239-3284"
+  },
+  {
+    "nome": "KAUÃ",
+    "ramal": "N/A",
+    "setor": "SEMENTES",
+    "gerente": "N/A",
+    "telefone": "99292-2296"
+  },
+  {
+    "nome": "LINDOMAR",
+    "ramal": "N/A",
+    "setor": "ENTRADA DE NOTAS PORTARIA",
+    "gerente": "N/A",
+    "telefone": "99262-0136"
+  },
+  {
+    "nome": "LISSANDRA",
+    "ramal": "N/A",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "99232-5838"
+  },
+  {
+    "nome": "LUCAS",
+    "ramal": "N/A",
+    "setor": "TRANSPORTE",
+    "gerente": "N/A",
+    "telefone": "99202-9260"
+  },
+  {
+    "nome": "LUCAS",
+    "ramal": "N/A",
+    "setor": "MANUTENÇÃO",
+    "gerente": "N/A",
+    "telefone": "99120-1251"
+  },
+  {
+    "nome": "LUCAS",
+    "ramal": "N/A",
+    "setor": "VETERINÁRIO",
+    "gerente": "N/A",
+    "telefone": "99172-0903"
+  },
+  {
+    "nome": "LUCIANA",
+    "ramal": "N/A",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "99158-8166"
+  },
+  {
+    "nome": "LUIS FERNANDO PORTO",
+    "ramal": "N/A",
+    "setor": "AUDITORIA",
+    "gerente": "N/A",
+    "telefone": "99254-5453"
+  },
+  {
+    "nome": "MAIKY",
+    "ramal": "N/A",
+    "setor": "SISTEMA",
+    "gerente": "N/A",
+    "telefone": "99160-6266"
+  },
+  {
+    "nome": "MALOTEIRO (OFFICE BOY)",
+    "ramal": "N/A",
+    "setor": "MALOTEIRO",
+    "gerente": "N/A",
+    "telefone": "99228-0798"
+  },
+  {
+    "nome": "MARINA",
+    "ramal": "N/A",
+    "setor": "ADMINISTRATIVO",
+    "gerente": "N/A",
+    "telefone": "99219-3565"
+  },
+  {
+    "nome": "MARLON",
+    "ramal": "N/A",
+    "setor": "FINANCEIRO",
+    "gerente": "N/A",
+    "telefone": "99219-3584"
+  },
+  {
+    "nome": "MOACIR",
+    "ramal": "N/A",
+    "setor": "GERENTE OPERACIONAL",
+    "gerente": "N/A",
+    "telefone": "99219-3478"
+  },
+  {
+    "nome": "MANUTENÇÃO",
+    "ramal": "N/A",
+    "setor": "MANUTENÇÃO",
+    "gerente": "N/A",
+    "telefone": "99103-4867"
+  },
+  {
+    "nome": "NAIR",
+    "ramal": "N/A",
+    "setor": "PROJETOS SOCIAIS",
+    "gerente": "N/A",
+    "telefone": "99221-5564"
+  },
+  {
+    "nome": "NEIMAR",
+    "ramal": "N/A",
+    "setor": "GERENTE PRODUÇÃO",
+    "gerente": "N/A",
+    "telefone": "99219-3414"
+  },
+  {
+    "nome": "OSMIR",
+    "ramal": "N/A",
+    "setor": "MANUTENÇÃO",
+    "gerente": "N/A",
+    "telefone": "99253-3508"
+  },
+  {
+    "nome": "PAULO",
+    "ramal": "N/A",
+    "setor": "ELETRICISTA",
+    "gerente": "N/A",
+    "telefone": "99261-4232"
+  },
+  {
+    "nome": "PAULO MENDES",
+    "ramal": "N/A",
+    "setor": "GERENTE DE PROJETOS",
+    "gerente": "N/A",
+    "telefone": "99219-3471"
+  },
+  {
+    "nome": "PEDRO",
+    "ramal": "N/A",
+    "setor": "VETERINÁRIO",
+    "gerente": "N/A",
+    "telefone": "99101-4689"
+  },
+  {
+    "nome": "RAFAEL",
+    "ramal": "N/A",
+    "setor": "IMPRENSA",
+    "gerente": "N/A",
+    "telefone": "99284-5128"
+  },
+  {
+    "nome": "RANIERI",
+    "ramal": "N/A",
+    "setor": "SUBGERENTE COMERCIALIZAÇÃO",
+    "gerente": "N/A",
+    "telefone": "99284-6195"
+  },
+  {
+    "nome": "RAUL MARCOLA",
+    "ramal": "N/A",
+    "setor": "ÁREA TÉCNICA",
+    "gerente": "N/A",
+    "telefone": "99249-3613"
+  },
+  {
+    "nome": "REINALDO",
+    "ramal": "N/A",
+    "setor": "MANUTENÇÃO",
+    "gerente": "N/A",
+    "telefone": "99219-3537"
+  },
+  {
+    "nome": "RENATA",
+    "ramal": "N/A",
+    "setor": "COMERCIALIZAÇÃO",
+    "gerente": "N/A",
+    "telefone": "99250-1693"
+  },
+  {
+    "nome": "RICHARD",
+    "ramal": "N/A",
+    "setor": "COMPRAS",
+    "gerente": "N/A",
+    "telefone": "99162-1737"
+  },
+  {
+    "nome": "RITA",
+    "ramal": "N/A",
+    "setor": "COMPRAS ALMOXARIFADO",
+    "gerente": "N/A",
+    "telefone": "99163-2744"
+  },
+  {
+    "nome": "RITA",
+    "ramal": "N/A",
+    "setor": "COMPRAS",
+    "gerente": "N/A",
+    "telefone": "99243-5140"
+  },
+  {
+    "nome": "SIRLENE",
+    "ramal": "N/A",
+    "setor": "RH",
+    "gerente": "N/A",
+    "telefone": "99230-6669"
+  },
+  {
+    "nome": "TALLITA",
+    "ramal": "N/A",
+    "setor": "SETOR TÉCNICO",
+    "gerente": "N/A",
+    "telefone": "99283-4973"
+  },
+  {
+    "nome": "YURI",
+    "ramal": "N/A",
+    "setor": "MANUTENÇÃO",
+    "gerente": "N/A",
+    "telefone": "99105-7952"
+  }
+]

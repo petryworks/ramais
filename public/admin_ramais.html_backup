@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administração de Ramais</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .header p {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    .nav-bar {
+      background: #f8f9fa;
+      padding: 15px 30px;
+      border-bottom: 1px solid #e9ecef;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-logout {
+      background: #dc3545;
+      color: white;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 13px;
+      transition: all 0.3s;
+    }
+
+    .btn-logout:hover {
+      background: #c82333;
+    }
+
+    .link {
+      text-decoration: none;
+      background: #e9ecef;
+      color: #333;
+      padding: 8px 12px;
+      border-radius: 5px;
+      font-weight: 600;
+      transition: all 0.3s;
+      font-size: 13px;
+    }
+
+    .link:hover {
+      background: #dee2e6;
+    }
+
+    .content {
+      padding: 30px;
+    }
+
+    .form-section {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 5px;
+      margin-bottom: 30px;
+    }
+
+    .form-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group label {
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #333;
+      font-size: 13px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      padding: 10px;
+      border: 2px solid #ddd;
+      border-radius: 5px;
+      font-size: 13px;
+      font-family: inherit;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .button-group {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    }
+
+    .btn-secondary {
+      background: #e9ecef;
+      color: #333;
+    }
+
+    .btn-secondary:hover {
+      background: #dee2e6;
+    }
+
+    .btn-danger {
+      background: #dc3545;
+      color: white;
+    }
+
+    .btn-danger:hover {
+      background: #c82333;
+    }
+
+    .btn-success {
+      background: #28a745;
+      color: white;
+    }
+
+    .btn-success:hover {
+      background: #218838;
+    }
+
+    .search-section {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+    }
+
+    .search-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+
+    .search-field {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .search-field label {
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #333;
+      font-size: 13px;
+    }
+
+    .search-field input {
+      padding: 10px;
+      border: 2px solid #ddd;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+
+    .search-field input:focus {
+      outline: none;
+      border-color: #667eea;
+    }
+
+    .table-responsive {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    thead {
+      background: #f8f9fa;
+    }
+
+    th {
+      padding: 12px;
+      text-align: left;
+      font-weight: 600;
+      color: #333;
+      border-bottom: 2px solid #e9ecef;
+    }
+
+    td {
+      padding: 12px;
+      border-bottom: 1px solid #e9ecef;
+    }
+
+    tbody tr:hover {
+      background: #f8f9fa;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #fafbfc;
+    }
+
+    .action-buttons {
+      display: flex;
+      gap: 5px;
+    }
+
+    .btn-small {
+      padding: 5px 10px;
+      font-size: 11px;
+    }
+
+    .no-data {
+      text-align: center;
+      padding: 40px;
+      color: #999;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .stat-card {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 20px;
+      border-radius: 5px;
+      text-align: center;
+    }
+
+    .stat-card .number {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .stat-card .label {
+      font-size: 12px;
+      opacity: 0.9;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+    }
+
+    .modal.show {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal-content {
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+      max-width: 500px;
+      width: 90%;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-header {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .modal-close {
+      float: right;
+      font-size: 28px;
+      font-weight: bold;
+      color: #aaa;
+      cursor: pointer;
+      line-height: 20px;
+    }
+
+    .modal-close:hover {
+      color: #000;
+    }
+
+    .alert {
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+
+    .alert-success {
+      background: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+    }
+
+    .alert-error {
+      background: #f8d7da;
+      color: #721c24;
+      border: 1px solid #f5c6cb;
+    }
+
+    .loading {
+      text-align: center;
+      padding: 20px;
+      color: #667eea;
+    }
+
+    .spinner {
+      border: 3px solid #f3f3f3;
+      border-top: 3px solid #667eea;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      animation: spin 1s linear infinite;
+      margin: 0 auto 10px;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @media (max-width: 768px) {
+      .header h1 {
+        font-size: 20px;
+      }
+
+      .nav-bar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .search-container {
+        grid-template-columns: 1fr;
+      }
+
+      .action-buttons {
+        flex-direction: column;
+      }
+
+      .btn-small {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>⚙️ Administração de Ramais</h1>
+      <p>Gerencie os dados de ramais internos</p>
+    </div>
+
+    <div class="nav-bar">
+      <div class="nav-links">
+        <a href="index.html" class="link">🔍 Voltar para Busca</a>
+        <button class="btn-logout" onclick="fazerLogout()">🚪 Logout</button>
+      </div>
+    </div>
+
+    <div class="content">
+      <!-- Alerta -->
+      <div id="alert" class="alert" style="display: none;"></div>
+
+      <!-- Seção de Estatísticas -->
+      <div id="stats-section" class="stats"></div>
+
+      <!-- Seção de Novo Ramal -->
+      <div class="form-section">
+        <div class="form-title">➕ Adicionar Novo Ramal</div>
+        <form id="formNovoRamal">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="novoNome">Nome *</label>
+              <input type="text" id="novoNome" required>
+            </div>
+            <div class="form-group">
+              <label for="novoRamal">Ramal *</label>
+              <input type="text" id="novoRamal" required>
+            </div>
+            <div class="form-group">
+              <label for="novoSetor">Setor *</label>
+              <input type="text" id="novoSetor" required>
+            </div>
+            <div class="form-group">
+              <label for="novoGerente">Gerente</label>
+              <input type="text" id="novoGerente">
+            </div>
+            <div class="form-group">
+              <label for="novoTelefone">Telefone</label>
+              <input type="text" id="novoTelefone">
+            </div>
+          </div>
+          <div class="button-group">
+            <button type="submit" class="btn btn-primary">Adicionar Ramal</button>
+            <button type="reset" class="btn btn-secondary">Limpar</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Seção de Listagem e Busca -->
+      <div class="search-section">
+        <div class="form-title">🔍 Buscar Ramais</div>
+        <div class="search-container">
+          <div class="search-field">
+            <label for="filtroNome">Nome</label>
+            <input type="text" id="filtroNome" placeholder="Ex: Marina...">
+          </div>
+          <div class="search-field">
+            <label for="filtroRamal">Ramal</label>
+            <input type="text" id="filtroRamal" placeholder="Ex: 3674...">
+          </div>
+          <div class="search-field">
+            <label for="filtroSetor">Setor</label>
+            <input type="text" id="filtroSetor" placeholder="Ex: Administrativo...">
+          </div>
+        </div>
+        <div class="button-group">
+          <button class="btn btn-primary" onclick="filtrarRamais()">Buscar</button>
+          <button class="btn btn-secondary" onclick="limparFiltros()">Limpar Filtros</button>
+        </div>
+      </div>
+
+      <div id="loadingContainer" class="loading" style="display: none;">
+        <div class="spinner"></div>
+        <p>Carregando dados...</p>
+      </div>
+
+      <div class="table-responsive">
+        <table id="tabelaRamais">
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Ramal</th>
+              <th>Setor</th>
+              <th>Gerente</th>
+              <th>Telefone</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="tabelaRamaisBody">
+          </tbody>
+        </table>
+      </div>
+
+      <div id="noData" class="no-data" style="display: none;">
+        <p>📭 Nenhum ramal encontrado</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Edição -->
+  <div id="modalEdicao" class="modal">
+    <div class="modal-content">
+      <span class="modal-close" onclick="fecharModal()">&times;</span>
+      <div class="modal-header">✏️ Editar Ramal</div>
+      <form id="formEdicao">
+        <div class="form-group" style="margin-bottom: 15px;">
+          <label for="editNome">Nome *</label>
+          <input type="text" id="editNome" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 15px;">
+          <label for="editRamal">Ramal *</label>
+          <input type="text" id="editRamal" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 15px;">
+          <label for="editSetor">Setor *</label>
+          <input type="text" id="editSetor" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 15px;">
+          <label for="editGerente">Gerente</label>
+          <input type="text" id="editGerente">
+        </div>
+        <div class="form-group" style="margin-bottom: 15px;">
+          <label for="editTelefone">Telefone</label>
+          <input type="text" id="editTelefone">
+        </div>
+        <div class="button-group">
+          <button type="submit" class="btn btn-primary">Salvar Alterações</button>
+          <button type="button" class="btn btn-secondary" onclick="fecharModal()">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    let dadosRamais = [];
+    let indexEdicao = -1;
+
+    // Inicializar ao carregar a página
+    document.addEventListener('DOMContentLoaded', function() {
+      carregarDados();
+
+      // Event listeners
+      document.getElementById('formNovoRamal').addEventListener('submit', adicionarRamal);
+      document.getElementById('formEdicao').addEventListener('submit', salvarEdicao);
+
+      // Busca ao pressionar Enter
+      document.getElementById('filtroNome').addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') filtrarRamais();
+      });
+      document.getElementById('filtroRamal').addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') filtrarRamais();
+      });
+      document.getElementById('filtroSetor').addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') filtrarRamais();
+      });
+    });
+
+    function carregarDados() {
+      document.getElementById('loadingContainer').style.display = 'block';
+
+      // Fazer requisição GET ao servidor para obter os dados
+      fetch('/api/ramais')
+        .then(response => {
+          if (!response.ok) {
+            throw new Error('Erro ao carregar dados do servidor');
+          }
+          return response.json();
+        })
+        .then(dados => {
+          dadosRamais = dados;
+          atualizarEstatisticas();
+          exibirRamais(dadosRamais);
+          document.getElementById('loadingContainer').style.display = 'none';
+        })
+        .catch(erro => {
+          console.error('Erro:', erro);
+          mostrarAlerta('Erro ao carregar dados: ' + erro.message, 'error');
+          document.getElementById('loadingContainer').style.display = 'none';
+        });
+    }
+
+    function atualizarEstatisticas() {
+      const statsContainer = document.getElementById('stats-section');
+      const setores = new Set(dadosRamais.map(r => r.setor).filter(s => s !== ''));
+      const gerentes = new Set(dadosRamais.map(r => r.gerente).filter(g => g !== ''));
+
+      statsContainer.innerHTML = `
+        <div class="stat-card">
+          <div class="number">${dadosRamais.length}</div>
+          <div class="label">Total de Ramais</div>
+        </div>
+        <div class="stat-card">
+          <div class="number">${setores.size}</div>
+          <div class="label">Setores</div>
+        </div>
+        <div class="stat-card">
+          <div class="number">${gerentes.size}</div>
+          <div class="label">Gerentes</div>
+        </div>
+      `;
+    }
+
+    function exibirRamais(ramais) {
+      const tbody = document.getElementById('tabelaRamaisBody');
+      const noData = document.getElementById('noData');
+
+      tbody.innerHTML = '';
+
+      if (ramais.length === 0) {
+        noData.style.display = 'block';
+        return;
+      }
+
+      noData.style.display = 'none';
+
+      ramais.forEach((ramal, index) => {
+        // Encontrar o índice correto do registro na lista original (dadosRamais)
+        const indexOriginal = dadosRamais.findIndex(r => 
+          r.nome === ramal.nome && r.ramal === ramal.ramal
+        );
+        
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>${ramal.nome || '-'}</td>
+          <td><strong>${ramal.ramal || '-'}</strong></td>
+          <td>${ramal.setor || '-'}</td>
+          <td>${ramal.gerente || '-'}</td>
+          <td>${ramal.telefone || '-'}</td>
+          <td>
+            <div class="action-buttons">
+              <button class="btn btn-primary btn-small" onclick="abrirEdicao(${indexOriginal})">Editar</button>
+              <button class="btn btn-danger btn-small" onclick="excluirRamal(${indexOriginal})">Excluir</button>
+            </div>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function adicionarRamal(e) {
+      e.preventDefault();
+
+      const novoRamal = {
+        nome: document.getElementById('novoNome').value.trim(),
+        ramal: document.getElementById('novoRamal').value.trim(),
+        setor: document.getElementById('novoSetor').value.trim(),
+        gerente: document.getElementById('novoGerente').value.trim(),
+        telefone: document.getElementById('novoTelefone').value.trim()
+      };
+
+      // Validar se o ramal já existe
+      if (dadosRamais.some(r => r.ramal === novoRamal.ramal)) {
+        mostrarAlerta('Já existe um ramal com este número!', 'error');
+        return;
+      }
+
+      // Fazer requisição POST ao servidor para adicionar o novo ramal
+      fetch('/api/ramais/novo', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(novoRamal)
+      })
+        .then(response => {
+          if (!response.ok) {
+            throw new Error('Erro ao adicionar ramal');
+          }
+          return response.json();
+        })
+        .then(data => {
+          mostrarAlerta('Ramal adicionado com sucesso!', 'success');
+          document.getElementById('formNovoRamal').reset();
+          carregarDados();
+        })
+        .catch(erro => {
+          console.error('Erro:', erro);
+          mostrarAlerta('Erro ao adicionar ramal: ' + erro.message, 'error');
+        });
+    }
+
+    function abrirEdicao(index) {
+      indexEdicao = index;
+      const ramal = dadosRamais[index];
+
+      document.getElementById('editNome').value = ramal.nome;
+      document.getElementById('editRamal').value = ramal.ramal;
+      document.getElementById('editSetor').value = ramal.setor;
+      document.getElementById('editGerente').value = ramal.gerente;
+      document.getElementById('editTelefone').value = ramal.telefone;
+
+      document.getElementById('modalEdicao').classList.add('show');
+    }
+
+    function fecharModal() {
+      document.getElementById('modalEdicao').classList.remove('show');
+      indexEdicao = -1;
+    }
+
+    function salvarEdicao(e) {
+      e.preventDefault();
+
+      if (indexEdicao === -1) return;
+
+      const ramalAtualizado = {
+        nome: document.getElementById('editNome').value.trim(),
+        ramal: document.getElementById('editRamal').value.trim(),
+        setor: document.getElementById('editSetor').value.trim(),
+        gerente: document.getElementById('editGerente').value.trim(),
+        telefone: document.getElementById('editTelefone').value.trim()
+      };
+
+      // Fazer requisição PUT ao servidor para atualizar o ramal
+      fetch(`/api/ramais/${indexEdicao}`, {
+        method: 'PUT',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(ramalAtualizado)
+      })
+        .then(response => {
+          if (!response.ok) {
+            throw new Error('Erro ao atualizar ramal');
+          }
+          return response.json();
+        })
+        .then(data => {
+          mostrarAlerta('Ramal atualizado com sucesso!', 'success');
+          fecharModal();
+          carregarDados();
+        })
+        .catch(erro => {
+          console.error('Erro:', erro);
+          mostrarAlerta('Erro ao atualizar ramal: ' + erro.message, 'error');
+        });
+    }
+
+    function excluirRamal(index) {
+      if (confirm('Tem certeza que deseja excluir este ramal?')) {
+        // Fazer requisição DELETE ao servidor para deletar o ramal
+        fetch(`/api/ramais/${index}`, {
+          method: 'DELETE'
+        })
+          .then(response => {
+            if (!response.ok) {
+              throw new Error('Erro ao deletar ramal');
+            }
+            return response.json();
+          })
+          .then(data => {
+            mostrarAlerta('Ramal deletado com sucesso!', 'success');
+            carregarDados();
+          })
+          .catch(erro => {
+            console.error('Erro:', erro);
+            mostrarAlerta('Erro ao deletar ramal: ' + erro.message, 'error');
+          });
+      }
+    }
+
+    function filtrarRamais() {
+      const nome = document.getElementById('filtroNome').value.toLowerCase();
+      const ramal = document.getElementById('filtroRamal').value.toLowerCase();
+      const setor = document.getElementById('filtroSetor').value.toLowerCase();
+
+      const resultados = dadosRamais.filter(item => {
+        return (nome === '' || item.nome.toLowerCase().includes(nome)) &&
+               (ramal === '' || item.ramal.toLowerCase().includes(ramal)) &&
+               (setor === '' || item.setor.toLowerCase().includes(setor));
+      });
+
+      exibirRamais(resultados);
+    }
+
+    function limparFiltros() {
+      document.getElementById('filtroNome').value = '';
+      document.getElementById('filtroRamal').value = '';
+      document.getElementById('filtroSetor').value = '';
+      exibirRamais(dadosRamais);
+    }
+
+    function mostrarAlerta(mensagem, tipo) {
+      const alertDiv = document.getElementById('alert');
+      alertDiv.textContent = mensagem;
+      alertDiv.className = `alert alert-${tipo}`;
+      alertDiv.style.display = 'block';
+
+      setTimeout(() => {
+        alertDiv.style.display = 'none';
+      }, 4000);
+    }
+
+    // Fechar modal ao clicar fora dele
+    window.onclick = function(event) {
+      const modal = document.getElementById('modalEdicao');
+      if (event.target === modal) {
+        fecharModal();
+      }
+    };
+
+    // Funcao de Logout
+    function fazerLogout() {
+      if (confirm('Tem certeza que deseja fazer logout?')) {
+        fetch('/api/logout', {
+          method: 'POST'
+        })
+          .then(response => {
+            if (response.ok) {
+              window.location.href = '/login';
+            }
+          })
+          .catch(erro => {
+            console.error('Erro ao fazer logout:', erro);
+            window.location.href = '/login';
+          });
+      }
+    }
+  </script>
+</body>
+</html>

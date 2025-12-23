@@ -1,0 +1,37 @@
+[
+  {
+    "nome": "Diego Test1",
+    "ramal": "3669",
+    "setor": "TI",
+    "gerente": "",
+    "telefone": ""
+  },
+  {
+    "nome": "Outro teste",
+    "ramal": "1234",
+    "setor": "ADM",
+    "gerente": "",
+    "telefone": "49 8888"
+  },
+  {
+    "nome": "Gustavo",
+    "ramal": "3684",
+    "setor": "TI",
+    "gerente": "",
+    "telefone": ""
+  },
+  {
+    "nome": "MercadoBR",
+    "ramal": "3044",
+    "setor": "Loja",
+    "gerente": "José 123",
+    "telefone": "(47) 3521-4785"
+  },
+  {
+    "nome": "Diego Teste",
+    "ramal": "123",
+    "setor": "reste",
+    "gerente": "teste 123",
+    "telefone": "47 8899988"
+  }
+]

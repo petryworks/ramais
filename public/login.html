@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Administração de Ramais</title>
+  <link rel="icon" type="image/png" href="/logo.png">
+  <!--<img src="/logo_teste.png" alt="Logo" class="logo-fixo" width="600" height="200">-->
+  <link rel="stylesheet" href="style_login.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-header">
+      <img src="/logo_3d.png" alt="Logo" class="logo-fixo" width="100" height="100">
+      <h1>🔐 Administração</h1>
+      <p>Acesso Restrito - Digite suas credenciais</p>
+    </div>
+
+    <div id="alert" class="alert"></div>
+
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="username">Usuário</label>
+        <input 
+          type="text" 
+          id="username" 
+          placeholder="Digite seu usuário"
+          required
+          autocomplete="username"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="password">Senha</label>
+        <input 
+          type="password" 
+          id="password" 
+          placeholder="Digite sua senha"
+          required
+          autocomplete="current-password"
+        >
+      </div>
+
+      <button type="submit" class="btn-login">Entrar</button>
+      <div class="loading" id="loading">
+        <div class="spinner"></div>
+      </div>
+    </form>
+
+    <div class="divider">ou</div>
+
+    <button class="btn-back" onclick="window.location.href='/'">Voltar para Página Inicial</button>
+  </div>
+
+  <script>
+    const loginForm = document.getElementById('loginForm');
+    const alertDiv = document.getElementById('alert');
+    const loadingDiv = document.getElementById('loading');
+
+    // Verificar se o usuário já está autenticado
+    document.addEventListener('DOMContentLoaded', function() {
+      verificarAutenticacao();
+    });
+
+    function verificarAutenticacao() {
+      // Fazer uma requisição ao servidor para verificar se o usuário está autenticado
+      fetch('/api/verificar-autenticacao')
+        .then(response => {
+          if (response.ok) {
+            // Se está autenticado, redirecionar para admin_ramais.html
+            window.location.href = '/admin_ramais.html';
+          }
+        })
+        .catch(erro => {
+          console.log('Usuário não autenticado');
+        });
+    }
+
+    loginForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const username = document.getElementById('username').value.trim();
+      const password = document.getElementById('password').value;
+
+      if (!username || !password) {
+        mostrarAlerta('Por favor, preencha todos os campos', 'error');
+        return;
+      }
+
+      // Mostrar spinner
+      loadingDiv.style.display = 'block';
+
+      // Enviar credenciais ao servidor
+      fetch('/api/login', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          username: username,
+          password: password
+        })
+      })
+        .then(response => {
+          loadingDiv.style.display = 'none';
+          
+          if (response.ok) {
+            mostrarAlerta('Login realizado com sucesso! Redirecionando...', 'info');
+            setTimeout(() => {
+              window.location.href = '/admin_ramais.html';
+            }, 1500);
+          } else if (response.status === 401) {
+            mostrarAlerta('Usuário ou senha incorretos', 'error');
+          } else {
+            mostrarAlerta('Erro ao realizar login', 'error');
+          }
+        })
+        .catch(erro => {
+          loadingDiv.style.display = 'none';
+          console.error('Erro:', erro);
+          mostrarAlerta('Erro de conexão com o servidor', 'error');
+        });
+    });
+
+    function mostrarAlerta(mensagem, tipo) {
+      alertDiv.textContent = mensagem;
+      alertDiv.className = `alert alert-${tipo === 'error' ? 'error' : 'info'}`;
+      alertDiv.style.display = 'block';
+
+      if (tipo === 'error') {
+        setTimeout(() => {
+          alertDiv.style.display = 'none';
+        }, 5000);
+      }
+    }
+
+    // Permitir login ao pressionar Enter
+    document.getElementById('password').addEventListener('keypress', function(e) {
+      if (e.key === 'Enter') {
+        loginForm.dispatchEvent(new Event('submit'));
+      }
+    });
+  </script>
+</body>
+</html>

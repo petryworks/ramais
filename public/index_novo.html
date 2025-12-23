@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca de Ramais Internos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .nav-bar {
+            background: #f8f9fa;
+            padding: 15px 30px;
+            border-bottom: 1px solid #e9ecef;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .link {
+            text-decoration: none;
+            background: #667eea;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-size: 13px;
+        }
+
+        .link:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+        }
+
+        .search-section {
+            padding: 30px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .search-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .search-field {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .search-field label {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .search-field input {
+            padding: 12px;
+            border: 2px solid #e9ecef;
+            border-radius: 5px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        .search-field input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-search {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            flex: 1;
+        }
+
+        .btn-search:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-clear {
+            background: #e9ecef;
+            color: #333;
+            flex: 1;
+        }
+
+        .btn-clear:hover {
+            background: #dee2e6;
+        }
+
+        .results-section {
+            padding: 30px;
+        }
+
+        .results-info {
+            margin-bottom: 20px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .results-info strong {
+            color: #333;
+        }
+
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        thead {
+            background: #f8f9fa;
+        }
+
+        th {
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+            color: #333;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        tbody tr:hover {
+            background: #f8f9fa;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #fafbfc;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+        }
+
+        .no-results p {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .footer {
+            background: #f8f9fa;
+            padding: 15px 30px;
+            text-align: center;
+            color: #666;
+            font-size: 12px;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+            color: #667eea;
+        }
+
+        .spinner {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #667eea;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .stat-card .number {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .stat-card .label {
+            font-size: 12px;
+            opacity: 0.9;
+        }
+
+        .alert {
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .alert-error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔍 Busca de Ramais Internos</h1>
+            <p>Localize facilmente ramais, setores e gerentes</p>
+        </div>
+
+        <div class="nav-bar">
+            <a href="admin_ramais.html" class="link">⚙️ Administração</a>
+            <a href="cadastro_celulares.html" class="link">📱 Cadastro de Celulares</a>
+        </div>
+
+        <div id="alertContainer"></div>
+
+        <div class="search-section">
+            <div class="search-container">
+                <div class="search-field">
+                    <label for="searchNome">Nome</label>
+                    <input type="text" id="searchNome" placeholder="Ex: Marina, Almir...">
+                </div>
+                <div class="search-field">
+                    <label for="searchRamal">Ramal</label>
+                    <input type="text" id="searchRamal" placeholder="Ex: 3674, 3664...">
+                </div>
+                <div class="search-field">
+                    <label for="searchSetor">Setor</label>
+                    <input type="text" id="searchSetor" placeholder="Ex: Administrativo...">
+                </div>
+                <div class="search-field">
+                    <label for="searchGerente">Gerente</label>
+                    <input type="text" id="searchGerente" placeholder="Ex: Marina...">
+                </div>
+                <div class="search-field">
+                    <label for="searchTelefone">Telefone</label>
+                    <input type="text" id="searchTelefone" placeholder="Ex: (11) 1234...">
+                </div>
+            </div>
+            <div class="button-group">
+                <button class="btn btn-search" onclick="buscar()">Buscar</button>
+                <button class="btn btn-clear" onclick="limpar()">Limpar</button>
+            </div>
+        </div>
+
+        <div class="results-section">
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Carregando dados...</p>
+            </div>
+
+            <div id="statsContainer" class="stats"></div>
+
+            <div id="resultsInfo" class="results-info"></div>
+
+            <div class="table-responsive">
+                <table id="resultsTable">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Ramal</th>
+                            <th>Setor</th>
+                            <th>Gerente</th>
+                            <th>Telefone</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsBody">
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="noResults" class="no-results" style="display: none;">
+                <p>📭 Nenhum resultado encontrado</p>
+                <p style="font-size: 12px;">Tente ajustar seus critérios de busca</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Ramais Internos | Última atualização: <span id="updateDate"></span></p>
+        </div>
+    </div>
+
+    <script>
+        let dadosOriginais = [];
+
+        // Inicializar ao carregar a página
+        document.addEventListener('DOMContentLoaded', function() {
+            carregarDados();
+            document.getElementById('updateDate').textContent = new Date().toLocaleDateString('pt-BR');
+            
+            // Permitir busca ao pressionar Enter
+            document.querySelectorAll('.search-field input').forEach(input => {
+                input.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        buscar();
+                    }
+                });
+            });
+        });
+
+        function carregarDados() {
+            document.getElementById('loading').style.display = 'block';
+
+            // Fazer requisição GET ao servidor para obter os dados
+            fetch('/api/ramais-publico')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Erro ao carregar dados do servidor');
+                    }
+                    return response.json();
+                })
+                .then(dados => {
+                    dadosOriginais = dados;
+                    exibirResultados(dadosOriginais);
+                    document.getElementById('loading').style.display = 'none';
+                })
+                .catch(erro => {
+                    console.error('Erro:', erro);
+                    mostrarAlerta('Erro ao carregar dados: ' + erro.message, 'error');
+                    document.getElementById('loading').style.display = 'none';
+                });
+        }
+
+        function buscar() {
+            const nome = document.getElementById('searchNome').value.toLowerCase();
+            const ramal = document.getElementById('searchRamal').value.toLowerCase();
+            const setor = document.getElementById('searchSetor').value.toLowerCase();
+            const gerente = document.getElementById('searchGerente').value.toLowerCase();
+            const telefone = document.getElementById('searchTelefone').value.toLowerCase();
+
+            document.getElementById('loading').style.display = 'block';
+
+            // Simular processamento
+            setTimeout(() => {
+                const resultados = dadosOriginais.filter(item => {
+                    return (nome === '' || item.nome.toLowerCase().includes(nome)) &&
+                           (ramal === '' || item.ramal.toLowerCase().includes(ramal)) &&
+                           (setor === '' || item.setor.toLowerCase().includes(setor)) &&
+                           (gerente === '' || item.gerente.toLowerCase().includes(gerente)) &&
+                           (telefone === '' || item.telefone.toLowerCase().includes(telefone));
+                });
+
+                document.getElementById('loading').style.display = 'none';
+                exibirResultados(resultados);
+            }, 300);
+        }
+
+        function exibirResultados(resultados) {
+            const tbody = document.getElementById('resultsBody');
+            const noResults = document.getElementById('noResults');
+            const resultsInfo = document.getElementById('resultsInfo');
+            const statsContainer = document.getElementById('statsContainer');
+            const resultsTable = document.getElementById('resultsTable');
+
+            tbody.innerHTML = '';
+
+            if (resultados.length === 0) {
+                noResults.style.display = 'block';
+                resultsTable.style.display = 'none';
+                resultsInfo.innerHTML = '';
+                statsContainer.innerHTML = '';
+                return;
+            }
+
+            noResults.style.display = 'none';
+            resultsTable.style.display = 'table';
+
+            // Exibir informações dos resultados
+            resultsInfo.innerHTML = `<strong>${resultados.length}</strong> resultado(s) encontrado(s)`;
+
+            // Calcular estatísticas
+            const setores = new Set(resultados.map(r => r.setor).filter(s => s !== ''));
+            const gerentes = new Set(resultados.map(r => r.gerente).filter(g => g !== ''));
+
+            statsContainer.innerHTML = `
+                <div class="stat-card">
+                    <div class="number">${resultados.length}</div>
+                    <div class="label">Total de Registros</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">${setores.size}</div>
+                    <div class="label">Setores</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">${gerentes.size}</div>
+                    <div class="label">Gerentes</div>
+                </div>
+            `;
+
+            // Preencher tabela
+            resultados.forEach(item => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${item.nome || '-'}</td>
+                    <td><strong>${item.ramal || '-'}</strong></td>
+                    <td>${item.setor || '-'}</td>
+                    <td>${item.gerente || '-'}</td>
+                    <td>${item.telefone || '-'}</td>
+                `;
+                tbody.appendChild(row);
+            });
+        }
+
+        function limpar() {
+            document.getElementById('searchNome').value = '';
+            document.getElementById('searchRamal').value = '';
+            document.getElementById('searchSetor').value = '';
+            document.getElementById('searchGerente').value = '';
+            document.getElementById('searchTelefone').value = '';
+            
+            exibirResultados(dadosOriginais);
+            document.getElementById('searchNome').focus();
+        }
+
+        function mostrarAlerta(mensagem, tipo) {
+            const alertContainer = document.getElementById('alertContainer');
+            const alertDiv = document.createElement('div');
+            alertDiv.className = `alert alert-${tipo}`;
+            alertDiv.textContent = mensagem;
+            alertContainer.innerHTML = '';
+            alertContainer.appendChild(alertDiv);
+
+            setTimeout(() => {
+                alertDiv.remove();
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
